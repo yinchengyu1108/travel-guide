@@ -1,0 +1,6524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>19天青少年毕业旅行·全攻略</title>
+<style>
+:root {
+    --primary: #2563eb;
+    --primary-light: #dbeafe;
+    --secondary: #f59e0b;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --text-light: #64748b;
+    --border: #e2e8f0;
+    --success: #10b981;
+    --danger: #ef4444;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* Header */
+.main-header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    background: linear-gradient(135deg, #1e40af, #3b82f6, #60a5fa);
+    color: white;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.main-header .subtitle {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.main-header .route {
+    margin-top: 12px;
+    font-size: 13px;
+    opacity: 0.8;
+    line-height: 1.8;
+}
+
+/* Sections */
+.section {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.section-title {
+    font-size: 22px;
+    color: var(--primary);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--primary-light);
+}
+
+.section-desc {
+    color: var(--text-light);
+    margin-bottom: 16px;
+}
+
+/* TOC */
+.toc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.toc-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: var(--primary-light);
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text);
+    transition: all 0.2s;
+}
+
+.toc-item:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.toc-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.toc-item:hover .toc-num {
+    background: white;
+    color: var(--primary);
+}
+
+.toc-title {
+    font-size: 15px;
+}
+
+/* City Cards */
+.city-card {
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-left: 4px solid var(--primary);
+}
+
+.city-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+.city-card h4 {
+    font-size: 15px;
+    margin: 10px 0 6px;
+    color: var(--text);
+}
+
+.highlight {
+    background: linear-gradient(90deg, var(--primary-light), transparent);
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* Tables */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.info-table th {
+    background: var(--primary);
+    color: white;
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.info-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.info-table tr:nth-child(even) {
+    background: var(--bg);
+}
+
+/* Transport Info */
+.transport-info {
+    margin-top: 10px;
+}
+
+.transport-info p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+/* Metro Tags */
+.metro-tags {
+    margin-top: 10px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.metro-line-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    background: linear-gradient(135deg, var(--primary), #3b82f6);
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 3px;
+}
+
+.metro-lines {
+    margin-bottom: 10px;
+}
+
+/* Station List */
+.station-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+}
+
+.station-item {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text);
+    border: 1px solid var(--border);
+    transition: all 0.2s;
+    font-size: 14px;
+}
+
+.station-item:hover {
+    border-color: var(--primary);
+    box-shadow: 0 2px 8px rgba(37,99,235,0.15);
+}
+
+.station-item .desc {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 2px;
+}
+
+/* Attraction Grid */
+.attraction-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.attraction-card {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--text);
+    border: 1px solid var(--border);
+    transition: all 0.2s;
+    position: relative;
+}
+
+.attraction-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(37,99,235,0.15);
+    transform: translateY(-2px);
+}
+
+.attr-icon {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.attr-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.attr-desc {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 2px;
+}
+
+.attr-nav {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 8px;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.attraction-card:hover .attr-nav {
+    background: var(--primary);
+    color: white;
+}
+
+/* Map Container */
+.map-container {
+    margin: 12px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+/* Bus Tips */
+.overview {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.bus-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.tip-item {
+    padding: 8px 12px;
+    background: var(--card-bg);
+    border-radius: 6px;
+    font-size: 14px;
+    border-left: 3px solid var(--secondary);
+}
+
+/* City Map Card */
+.city-map-card {
+    background: var(--bg);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+}
+
+.city-map-card h3 {
+    font-size: 20px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+/* Markdown Content Styling */
+.md-content h1 { font-size: 24px; color: var(--primary); margin: 20px 0 12px; }
+.md-content h2 { font-size: 20px; color: var(--primary); margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--primary-light); }
+.md-content h3 { font-size: 17px; color: var(--text); margin: 14px 0 8px; }
+.md-content h4 { font-size: 15px; margin: 10px 0 6px; }
+.md-content p { margin: 6px 0; }
+.md-content ul, .md-content ol { padding-left: 20px; margin: 6px 0; }
+.md-content li { margin: 3px 0; }
+.md-content blockquote {
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    padding: 10px 16px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+}
+.md-content code {
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+.md-content pre {
+    background: #1e293b;
+    color: #e2e8f0;
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 10px 0;
+    font-size: 13px;
+}
+.md-content pre code { background: none; color: inherit; padding: 0; }
+.md-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; overflow-x: auto; display: block; }
+.md-content th { background: var(--primary); color: white; padding: 8px 12px; text-align: left; }
+.md-content td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+.md-content tr:nth-child(even) { background: var(--bg); }
+.md-content hr { border: none; border-top: 1px solid var(--border); margin: 16px 0; }
+.md-content strong { color: var(--text); }
+.md-content input[type="checkbox"] { margin-right: 6px; }
+
+/* Back to top */
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    z-index: 100;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container { padding: 8px; }
+    .main-header { padding: 24px 16px 20px; }
+    .main-header h1 { font-size: 22px; }
+    .section { padding: 16px; }
+    .attraction-grid { grid-template-columns: repeat(2, 1fr); }
+    .station-list { grid-template-columns: repeat(2, 1fr); }
+    .md-content table { font-size: 12px; }
+    .md-content th, .md-content td { padding: 6px 8px; }
+}
+
+/* Print */
+@media print {
+    body { background: white; }
+    .section { box-shadow: none; border: 1px solid #ddd; }
+    .back-top { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="main-header" id="top">
+    <h1>🌏 19天青少年毕业旅行·全攻略</h1>
+    <div class="subtitle">长春出发 → 先南后北 → 10城纵贯中国</div>
+    <div class="route">深圳 → 香港 → 澳门 → 广州 → 长沙 → 洛阳 → 老君山 → 南京 → 苏州 → 烟台 → 威海 → 大连</div>
+    <div class="route">2026年7月24日 — 8月11日 | 尹成宇 · 刘家诚 · 阚文泽</div>
+</div>
+
+<div class="section" id="toc">
+<h2 class="section-title">📋 目录</h2>
+<div class="toc-list">
+<a href="#part-plan" class="toc-item"><span class="toc-num">一</span><span class="toc-title">行程规划（逐日行程 + 预算 + 安全 + 清单）</span></a>
+<a href="#part-guide" class="toc-item"><span class="toc-num">二</span><span class="toc-title">实操指南（购票 + 酒店 + 预约 + 门票优惠）</span></a>
+<a href="#part-ticket" class="toc-item"><span class="toc-num">三</span><span class="toc-title">购票时间计划</span></a>
+<a href="#transport" class="toc-item"><span class="toc-num">四</span><span class="toc-title">各城市最具性价比交通方式</span></a>
+<a href="#metro-maps" class="toc-item"><span class="toc-num">五</span><span class="toc-title">地铁线路示意图</span></a>
+<a href="#attraction-maps" class="toc-item"><span class="toc-num">六</span><span class="toc-title">景点分布图（点击导航）</span></a>
+<a href="#bus-transit" class="toc-item"><span class="toc-num">七</span><span class="toc-title">各城市公交交通指南</span></a>
+</div>
+</div>
+
+
+<div class="section" id="part-plan">
+    <h2 class="section-title">📅 第一部分：行程规划</h2>
+    <div class="md-content"><h1 id="19">🌏 19天青少年毕业旅行·全攻略</h1>
+<h2 id="10">长春出发 → 先南后北 → 10城纵贯中国</h2>
+<hr />
+<h2 id="_1">📋 行程概览</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>出行人员</strong></td>
+<td>尹成宇、刘家诚（全程19天）；阚文泽（华南段8天）</td>
+</tr>
+<tr>
+<td><strong>出发地</strong></td>
+<td>吉林长春</td>
+</tr>
+<tr>
+<td><strong>提前到达</strong></td>
+<td>7月23日（周四）晚22:00抵达深圳，入住酒店（不计入19天行程）</td>
+</tr>
+<tr>
+<td><strong>日期</strong></td>
+<td>2026年7月24日（周五）— 8月11日（周二）</td>
+</tr>
+<tr>
+<td><strong>总天数</strong></td>
+<td>19天（7月24日-8月11日）</td>
+</tr>
+<tr>
+<td><strong>总预算</strong></td>
+<td>尹成宇/刘家诚：不含机票人均8,000元（总计16,000元）；阚文泽：仅华南段3人AA（无预算上限）（机票另计）</td>
+</tr>
+<tr>
+<td><strong>路线逻辑</strong></td>
+<td>先南后北：华南→华中→中原→华东→胶东→辽东→东北</td>
+</tr>
+<tr>
+<td><strong>途经城市</strong></td>
+<td>深圳→香港→澳门→广州→长沙→洛阳→老君山→南京→苏州→烟台→威海→大连</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_2">👥 人员安排</h3>
+<table>
+<thead>
+<tr>
+<th>段落</th>
+<th>日期</th>
+<th>天数</th>
+<th>参与人员</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>华南段</strong></td>
+<td>7月24日-7月31日</td>
+<td>8天（Day 1-8）</td>
+<td>尹成宇、刘家诚、阚文泽（3人）</td>
+<td>深圳→香港→澳门→广州</td>
+</tr>
+<tr>
+<td><strong>其他段</strong></td>
+<td>8月1日-8月11日</td>
+<td>11天（Day 9-19）</td>
+<td>尹成宇、刘家诚（2人）</td>
+<td>长沙→洛阳→老君山→南京→苏州→烟台→威海→大连</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 阚文泽在广州站结束行程（Day 8晚卧铺到长沙后离队），尹成宇和刘家诚继续北上完成全程。</p>
+</blockquote>
+<h3 id="_3">路线地图示意</h3>
+<pre><code>长春 ✈ → 深圳 🚌 → 香港 🚌 → 澳门 🚌 → 广州（3整天）
+  🚂卧铺 → 长沙（1.5天）🚂卧铺 → 洛阳 🚌 → 老君山
+  🚂卧铺 → 南京 🚄 → 苏州 🚄 → 烟台 🚃 → 威海
+  🚢渡轮 → 大连 🚄 → 长春
+</code></pre>
+<h3 id="_4">住宿安排逻辑</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>房间数</strong></td>
+<td>3人共住1间（标准双床房或家庭房加床）/ 2人住1间</td>
+</tr>
+<tr>
+<td><strong>预算标准</strong></td>
+<td>300-400元/间/晚，取均价350元</td>
+</tr>
+<tr>
+<td><strong>人均费用</strong></td>
+<td>3人段约117元/晚，2人段约175元/晚</td>
+</tr>
+<tr>
+<td><strong>酒店总晚数</strong></td>
+<td>14晚（另有4晚在火车/渡轮上，无需住宿费）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 全程共18晚住宿，其中14晚酒店+4晚火车/渡轮，经济实惠</p>
+</blockquote>
+<hr />
+<h2 id="_5">📅 逐日行程</h2>
+<hr />
+<h3 id="day-0-723">Day 0 | 7月23日（周四）| 🛫 长春 → 深圳（提前到达）</h3>
+<p><strong>🚗 城际交通</strong>：长春龙嘉机场 ✈ 深圳宝安机场（机票另计）
+<strong>🏨 住宿</strong>：深圳福田区（靠近地铁1号线/4号线沿线），家庭房/双床房加床约350元/间</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>白天</td>
+<td>长春→深圳（飞机）</td>
+<td>建议选择下午航班</td>
+</tr>
+<tr>
+<td>22:00</td>
+<td>抵达深圳宝安机场</td>
+<td></td>
+</tr>
+<tr>
+<td>22:30</td>
+<td>🚇 地铁/打车前往酒店</td>
+<td>机场→福田区约40分钟</td>
+</tr>
+<tr>
+<td>23:30</td>
+<td>🏨 入住酒店</td>
+<td>休息，为明天正式开始行程养精蓄锐</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 <strong>7月23日不计入19天行程</strong>，仅为提前到达日。当晚到达后直接入住休息。</p>
+</blockquote>
+<hr />
+<h3 id="day-1-724">Day 1 | 7月24日（周五）| 🛫 深圳·初见华南</h3>
+<p><strong>🏨 住宿</strong>：深圳福田区（靠近地铁1号线/4号线沿线），家庭房/双床房加床约350元/间</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>🥣 早餐</td>
+<td>酒店附近包子+豆浆，人均8元</td>
+</tr>
+<tr>
+<td>09:00-11:30</td>
+<td>🌊 <strong>深圳湾公园</strong></td>
+<td>沿海岸线散步，远眺深圳湾大桥和对岸香港</td>
+</tr>
+<tr>
+<td>11:30-13:00</td>
+<td>🍜 午餐：酒店附近茶餐厅</td>
+<td>广式肠粉、叉烧饭，人均25元</td>
+</tr>
+<tr>
+<td>13:30-15:00</td>
+<td>🌊 <strong>人才公园</strong></td>
+<td>π桥、星光桥打卡</td>
+</tr>
+<tr>
+<td>15:30-17:30</td>
+<td>🛍️ <strong>东门老街</strong></td>
+<td>深圳最老牌的商业街区，感受深圳速度背后的市井烟火</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>🍽️ 晚餐：海岸城/万象城</td>
+<td>人均60元</td>
+</tr>
+<tr>
+<td>19:30-21:00</td>
+<td>🌃 <strong>海上世界</strong>（远观）</td>
+<td>海滨夜景、灯光秀，感受深圳湾夜生活</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：从东北到华南的地理跨越，深圳湾对岸就是香港——旅程的起点就是"看世界"的开始。</p>
+<blockquote>
+<p>📱 <strong>报平安</strong>：到达酒店后给家长发消息，附定位+照片</p>
+</blockquote>
+<hr />
+<h3 id="day-2-725">Day 2 | 7月25日（周六）| 🏙️ 深圳·科技海岸线</h3>
+<p><strong>🚇 市内交通</strong>：地铁+步行，全天约15元
+<strong>🏨 住宿</strong>：同上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐</td>
+<td>酒店附近包子+豆浆，人均8元</td>
+</tr>
+<tr>
+<td>08:00-10:00</td>
+<td>🛍️ <strong>东门老街</strong></td>
+<td>深圳最老牌的商业街区，感受深圳速度背后的市井烟火</td>
+</tr>
+<tr>
+<td>10:00-12:00</td>
+<td>🏬 <strong>万象城</strong></td>
+<td>高端商业体验，逛逛不买也长见识</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 午餐：东门美食城</td>
+<td>人均30元</td>
+</tr>
+<tr>
+<td>13:30-15:30</td>
+<td>🌳 <strong>莲花山公园</strong></td>
+<td>登顶看邓小平铜像，俯瞰深圳CBD全景</td>
+</tr>
+<tr>
+<td>16:00-17:30</td>
+<td>🌿 <strong>深圳湾公园</strong>（补拍）</td>
+<td>上次未尽兴的海景，这次仔细看</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>🍽️ 晚餐</td>
+<td>人均50元</td>
+</tr>
+<tr>
+<td>19:30-21:00</td>
+<td>📚 <strong>钟书阁</strong>（万象城附近）</td>
+<td>最美书店打卡，感受深圳文化气质</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：从市井老街到国际mall，从山顶俯瞰到海边漫步——一天之内体验深圳的多面性格。</p>
+<hr />
+<h3 id="day-3-726">Day 3 | 7月26日（周日）| 🤖 深圳·科技探索日</h3>
+<p><strong>🚇 市内交通</strong>：地铁+步行，全天约15元
+<strong>🏨 住宿</strong>：同上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐</td>
+<td></td>
+</tr>
+<tr>
+<td>08:00-09:30</td>
+<td>🤖 <strong>大疆旗舰店</strong>（欢乐海岸店）</td>
+<td>体验最新无人机、手持云台，科技感拉满</td>
+</tr>
+<tr>
+<td>10:00-12:00</td>
+<td>📱 <strong>华强北</strong></td>
+<td>全球最大电子市场！手机配件、智能硬件、新奇电子产品，开眼界</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 午餐：华强北美食广场</td>
+<td>人均30元</td>
+</tr>
+<tr>
+<td>13:30-15:00</td>
+<td>🏢 <strong>卓越中心</strong></td>
+<td>深圳CBD核心区，感受一线城市商务氛围</td>
+</tr>
+<tr>
+<td>15:30-17:00</td>
+<td>🏬 <strong>万象天地</strong></td>
+<td>开放式街区商业体，拍照+逛街</td>
+</tr>
+<tr>
+<td>17:30-18:30</td>
+<td>🌈 <strong>岗厦北站</strong></td>
+<td>网红彩虹地铁站打卡！超出片</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>🍽️ 晚餐</td>
+<td>人均60元，告别深圳大餐</td>
+</tr>
+<tr>
+<td>20:00-21:00</td>
+<td>🌃 酒店附近散步</td>
+<td>收拾行李，准备明天过关</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：华强北是"中国硅谷"的缩影，大疆旗舰店是全球科技标杆——在这里看到的不仅是产品，更是中国科技力量的前沿。</p>
+<hr />
+<h3 id="day-4-727">Day 4 | 7月27日（周一）| 🇭🇰 香港一日游</h3>
+<p><strong>🚌 交通</strong>：福田口岸过关（6:30开门），港铁+步行+天星小轮+叮叮车
+<strong>💰 香港花费</strong>：港铁约40HKD + 天星小轮5HKD + 叮叮车3HKD + 餐饮约150HKD
+<strong>⚠️ 过关提示</strong>：港澳通行证+有效香港签注，刷通行证+指纹过关
+<strong>🏨 住宿</strong>：回深圳，同一酒店</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>06:30</td>
+<td>🚇 福田口岸过关</td>
+<td>早高峰前过关，人少快速</td>
+</tr>
+<tr>
+<td>07:30</td>
+<td>🚇 港铁东铁线→旺角</td>
+<td>落马洲站上车</td>
+</tr>
+<tr>
+<td>08:00-09:30</td>
+<td>🏙️ <strong>旺角</strong></td>
+<td>朗豪坊（观光电梯）、花园街、女人街、超长扶梯、天桥系统</td>
+</tr>
+<tr>
+<td>09:30-10:30</td>
+<td>🚓 <strong>油麻地</strong></td>
+<td>油麻地警署（打卡）、庙街（白天逛逛感受老街氛围）</td>
+</tr>
+<tr>
+<td>10:30-12:30</td>
+<td>🛍️ <strong>尖沙咀</strong></td>
+<td>中港城→海港城（逛奢侈品长见识）→K11 MUSEA（文艺商场）</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>🍜 午餐：尖沙咀</td>
+<td>港式烧腊饭，人均50HKD</td>
+</tr>
+<tr>
+<td>13:30-14:30</td>
+<td>🚢 <strong>天星小轮</strong></td>
+<td>尖沙咀↔中环，2元港币，世界级维港体验</td>
+</tr>
+<tr>
+<td>14:30-15:30</td>
+<td>🏛️ <strong>中环</strong></td>
+<td>IFC、半山扶梯、坚尼地城体验叮叮车</td>
+</tr>
+<tr>
+<td>15:30-16:30</td>
+<td>🏔️ <strong>太平山</strong></td>
+<td>山顶缆车上山，凌霄阁观景台俯瞰全港</td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🌅 <strong>金紫荆广场</strong></td>
+<td>回归纪念、维港海岸线</td>
+</tr>
+<tr>
+<td>18:00-19:30</td>
+<td>🌆 <strong>维多利亚港落日</strong></td>
+<td>尖沙咀海滨，看太阳落入港岛那边</td>
+</tr>
+<tr>
+<td>19:30-20:30</td>
+<td>✨ <strong>星光大道</strong></td>
+<td>夜景灯光秀"幻彩咏香江"（每晚20:00）</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>🚇 港铁返回福田口岸</td>
+<td>22:30前过关</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：一天之内体验"一国两制"，从旺角的市井到中环的国际金融中心，天星小轮2块钱看世界级海港——这是课本上读不到的香港。</p>
+<hr />
+<h3 id="day-5-728">Day 5 | 7月28日（周二）| 🇲🇴 澳门一日游 → 广州</h3>
+<p><strong>🚌 交通</strong>：深圳 🚌 澳门（港珠澳大桥穿梭巴士"金巴"或跨境大巴，约1.5-2h），晚上澳门→珠海拱北口岸步行过关→珠海站 🚃 广州（约2h）
+<strong>💰 澳门交通</strong>：免费发财车（赌场接驳巴士）为主
+<strong>🏨 住宿</strong>：广州越秀区/天河区，家庭房/双床房加床约350元/间</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>深圳口岸乘跨境巴士→澳门</td>
+<td>港珠澳大桥金巴/跨境大巴约80元/人</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td>抵达澳门</td>
+<td></td>
+</tr>
+<tr>
+<td>08:30-09:00</td>
+<td>🚌 免费发财车→大三巴</td>
+<td>澳门赌场免费接驳巴士，体验"赌城"文化</td>
+</tr>
+<tr>
+<td>09:00-10:30</td>
+<td>⛪ <strong>大三巴 + 玫瑰圣母堂</strong></td>
+<td>世界文化遗产，400年历史的大三巴牌坊</td>
+</tr>
+<tr>
+<td>10:30-11:30</td>
+<td>🏘️ <strong>疯堂斜巷 + 东望洋新街</strong></td>
+<td>南欧式老街，彩色房子+碎石路，超出片</td>
+</tr>
+<tr>
+<td>11:30</td>
+<td>🍜 午餐：澳门半岛</td>
+<td>葡式蛋挞+猪扒包，人均40元</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>🚌 发财车→氹仔</td>
+<td></td>
+</tr>
+<tr>
+<td>13:00-14:00</td>
+<td>🏘️ <strong>官也街</strong></td>
+<td>澳门小吃街，双皮奶、木糠布甸</td>
+</tr>
+<tr>
+<td>14:00-17:00</td>
+<td>🏨 <strong>度假村巡礼</strong></td>
+<td>威尼斯人（室内运河）→巴黎人（铁塔）→伦敦人（英式建筑）→澳门银河</td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🌳 度假村间步行连廊</td>
+<td>感受世界级度假综合体的规模</td>
+</tr>
+<tr>
+<td>18:00-19:00</td>
+<td>🍽️ 晚餐：官也街或氹仔</td>
+<td>人均60元</td>
+</tr>
+<tr>
+<td>19:00-20:00</td>
+<td>⛲ <strong>永利皇宫</strong>（远观音乐喷泉）</td>
+<td>免费观赏</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>🚶 步行→拱北口岸（珠海）</td>
+<td>约30分钟</td>
+</tr>
+<tr>
+<td>21:30</td>
+<td>🚃 珠海站→广州东</td>
+<td>城际列车约2h，票价约75元</td>
+</tr>
+<tr>
+<td>23:30</td>
+<td>抵达广州，入住酒店</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：澳门的中西文化融合是世界独一无二的——大三巴前是葡式广场，转过街角就是中式庙宇；威尼斯人的室内运河让你一秒穿越到意大利。</p>
+<hr />
+<h3 id="day-6-729-day1">Day 6 | 7月29日（周三）| 🏛️ 广州Day1·黄埔军校+西关风情</h3>
+<p><strong>🚇 市内交通</strong>：地铁+轮渡+步行
+<strong>🏨 住宿</strong>：同上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐：广州肠粉</td>
+<td>人均10元，正宗布拉肠</td>
+</tr>
+<tr>
+<td>08:00-09:00</td>
+<td>🚇 地铁前往黄埔军校</td>
+<td>地铁5号线→鱼珠站，转轮渡/公交到长洲岛（约1小时）</td>
+</tr>
+<tr>
+<td>09:00-11:30</td>
+<td>🎖️ <strong>黄埔军校旧址纪念馆</strong></td>
+<td>中国近代军事教育的摇篮，孙中山创办，国共名将的母校（免费，预约）</td>
+</tr>
+<tr>
+<td>11:30-12:00</td>
+<td>🚇 轮渡返回市区</td>
+<td>长洲岛→鱼珠，可欣赏珠江风光</td>
+</tr>
+<tr>
+<td>12:00-13:00</td>
+<td>🍜 午餐：荔湾区西关</td>
+<td>人均40元，尝云吞面、牛杂、马蹄糕</td>
+</tr>
+<tr>
+<td>13:00-14:30</td>
+<td>🏛️ <strong>陈家祠</strong></td>
+<td>岭南建筑艺术明珠，精美木雕砖雕石雕（门票10元）</td>
+</tr>
+<tr>
+<td>14:30-16:00</td>
+<td>🏘️ <strong>永庆坊</strong></td>
+<td>西关老街活化项目，骑楼、粤剧艺术博物馆、李小龙祖居</td>
+</tr>
+<tr>
+<td>16:00-17:00</td>
+<td>🏘️ <strong>荔枝湾涌</strong></td>
+<td>紧邻永庆坊，岭南水乡风貌，河涌两岸老西关民居</td>
+</tr>
+<tr>
+<td>17:00-18:30</td>
+<td>🛍️ <strong>上下九步行街</strong></td>
+<td>广州最长骑楼商业街，百年老字号集中地</td>
+</tr>
+<tr>
+<td>18:30</td>
+<td>🍽️ 晚餐：上下九</td>
+<td>人均50元，银记肠粉、南信双皮奶</td>
+</tr>
+<tr>
+<td>19:30-21:00</td>
+<td>🌃 <strong>北京路步行街</strong></td>
+<td>千年古道遗址（玻璃地面下可见），广州最繁华商业街</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>🏮 <strong>大佛古寺</strong>（夜景）</td>
+<td>北京路上的千年古刹，夜景灯光庄严</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：黄埔军校是中国近代史上最著名的军校，培养了无数军事人才——站在操场和教室前，能感受到那个年代的热血与理想。下午的西关之旅则展现广州2000年历史——陈家祠的匠人精神、永庆坊的老城新生。上下九的骑楼是广州独有的城市肌理。</p>
+<blockquote>
+<p>⚠️ <strong>黄埔军校注意</strong>：周一闭馆！需提前在"黄埔军校旧址纪念馆"微信公众号预约，凭身份证入馆。</p>
+</blockquote>
+<hr />
+<h3 id="day-7-730-day2">Day 7 | 7月30日（周四）| 🏛️ 广州Day2·千年古城</h3>
+<p><strong>🚇 市内交通</strong>：地铁+步行
+<strong>🏨 住宿</strong>：同上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐：艇仔粥+猪肠粉</td>
+<td>人均10元</td>
+</tr>
+<tr>
+<td>08:00-09:30</td>
+<td>⛪ <strong>石室圣心大教堂</strong></td>
+<td>全石结构哥特式教堂，亚洲最大之一，双塔尖高耸入云（免费）</td>
+</tr>
+<tr>
+<td>10:00-11:30</td>
+<td>🏛️ <strong>农讲所</strong></td>
+<td>毛泽东同志主办农民运动讲习所旧址，红色历史地标（免费）</td>
+</tr>
+<tr>
+<td>11:30-12:30</td>
+<td>🍜 午餐：越秀区</td>
+<td>人均40元，尝白云猪手、广州酒家早茶点心</td>
+</tr>
+<tr>
+<td>13:00-15:00</td>
+<td>🏛️ <strong>南越王博物馆</strong></td>
+<td>两千年前的南越国文明，镇馆之宝丝缕玉衣（门票10元）</td>
+</tr>
+<tr>
+<td>15:00-16:30</td>
+<td>🏛️ <strong>中山纪念堂</strong></td>
+<td>纪念孙中山的宏伟建筑，八角形宫殿式，气势恢宏（门票10元）</td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🛍️ <strong>北京路补逛</strong></td>
+<td>昨日未尽兴，今天深入探索，买手信</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>🍽️ 晚餐：北京路</td>
+<td>人均50元，达扬炖品（原盅炖汤）</td>
+</tr>
+<tr>
+<td>19:30-21:00</td>
+<td>🌃 <strong>珠江夜游</strong></td>
+<td>天字码头出发，沿途看广州塔、海心桥、猎德大桥灯光（船票约80元）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：石室圣心大教堂的哥特穹顶与南越王墓的两千年文明形成奇妙对话——广州是一座把历史藏在街巷里的城市，每一步都踩在时间的层叠上。</p>
+<hr />
+<h3 id="day-8-731-day3">Day 8 | 7月31日（周五）| 🏛️ 广州Day3·城市地标 → 🚂 夜火车去长沙</h3>
+<p><strong>🚇 市内交通</strong>：地铁+步行
+<strong>🚂 夜间交通</strong>：广州 🚂 长沙（Z/T列车），参考Z802约22:00发→06:00+1到，硬卧约150元/人
+<strong>🏨 住宿</strong>：夜间火车上（省一晚住宿费！）</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐：老广州豆浆油条</td>
+<td>人均8元</td>
+</tr>
+<tr>
+<td>08:00-09:30</td>
+<td>🛕 <strong>六榕寺</strong></td>
+<td>千年古寺，六榕花塔是广州地标之一（门票5元）</td>
+</tr>
+<tr>
+<td>10:00-12:00</td>
+<td>🏛️ <strong>广东省博物馆</strong></td>
+<td>"月光宝盒"造型，海洋生物标本、潮州木雕精品展（免费，预约）</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 午餐：珠江新城</td>
+<td>人均50元</td>
+</tr>
+<tr>
+<td>13:00-14:30</td>
+<td>🌿 <strong>花城广场</strong></td>
+<td>广州城市客厅，周边高楼林立，感受现代广州</td>
+</tr>
+<tr>
+<td>14:30-15:30</td>
+<td>🌉 <strong>海心沙</strong></td>
+<td>2010年亚运会开幕式举办地，珠江上的小岛公园</td>
+</tr>
+<tr>
+<td>15:30-16:30</td>
+<td>🎒 回酒店收拾行李、退房</td>
+<td></td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🍽️ 晚餐：广州塔附近</td>
+<td>人均60元，告别广州最后一餐</td>
+</tr>
+<tr>
+<td>18:00-19:30</td>
+<td>🗼 <strong>广州塔</strong>（小蛮腰）</td>
+<td>600米高，登塔俯瞰广州全城夜景（门票约150元，外观免费）</td>
+</tr>
+<tr>
+<td>19:30-20:00</td>
+<td>📸 海心桥拍广州塔夜景</td>
+<td>广州最新网红打卡点</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>🚉 广州站</td>
+<td>提前1小时到站</td>
+</tr>
+<tr>
+<td>22:00</td>
+<td>🚂 出发→长沙</td>
+<td>卧铺睡觉💤</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：从花城广场的摩天楼群到广州塔的600米高空——广州既有两千年底蕴，也有国际化大都市的现代天际线。站在塔顶俯瞰珠江两岸，是这次旅程"见世面"的缩影。</p>
+<blockquote>
+<p>📱 <strong>报平安</strong>：上火车前给家长发消息，告知明早到长沙</p>
+</blockquote>
+<hr />
+<h3 id="day-9-81-day1">Day 9 | 8月1日（周六）| 🌶️ 长沙Day1·橘子洲头+岳麓书院</h3>
+<p><strong>🚂 到达</strong>：约06:00抵达长沙站
+<strong>🚇 市内交通</strong>：地铁+步行，全天约15元
+<strong>🏨 住宿</strong>：长沙市区（靠近地铁2号线沿线），双床房约350元/间，2人AA</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>06:00</td>
+<td>抵达长沙站</td>
+<td></td>
+</tr>
+<tr>
+<td>06:30</td>
+<td>🎒 酒店寄存行李</td>
+<td></td>
+</tr>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐：长沙米粉</td>
+<td>人均8元（⚠️ 备注完全不放辣！清汤米粉）</td>
+</tr>
+<tr>
+<td>08:00-10:30</td>
+<td>🍊 <strong>橘子洲</strong></td>
+<td>地铁2号线直达，毛泽东青年雕像、橘子洲头，感受"独立寒秋，湘江北去"</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td>🍜 午餐：湖南大学附近</td>
+<td>⚠️ 务必说"完全不放辣椒"！推荐：糖油粑粑、蒜蓉口味虾、臭豆腐（原味）</td>
+</tr>
+<tr>
+<td>12:00-15:30</td>
+<td>⛰️ <strong>岳麓山 + 岳麓书院 + 爱晚亭 + 湖南大学</strong></td>
+<td>千年学府岳麓书院（门票40元），爱晚亭拍照，沿湖南大学校园漫步</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td>🎒 回酒店短暂休整</td>
+<td></td>
+</tr>
+<tr>
+<td>17:00-18:30</td>
+<td>🏘️ <strong>太平老街</strong></td>
+<td>长沙保存最完好的古街，清代建筑风格，贾谊故居在此，小吃逛街</td>
+</tr>
+<tr>
+<td>18:30-19:00</td>
+<td>🏯 <strong>杜甫江阁</strong>（外观）</td>
+<td>湘江边的仿唐建筑，纪念诗圣杜甫，夕阳下拍照极美</td>
+</tr>
+<tr>
+<td>19:00-20:00</td>
+<td>🍽️ 晚餐：坡子街/火宫殿</td>
+<td>火宫殿是长沙百年老字号！推荐不辣：糖油粑粑、臭豆腐、肉丝馓子</td>
+</tr>
+<tr>
+<td>20:00-21:30</td>
+<td>🛍️ <strong>黄兴路步行街</strong></td>
+<td>长沙最繁华的商业街，感受"星城"夜生活</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：橘子洲头的青年毛泽东雕像是长沙的灵魂地标，岳麓书院是千年学脉所在——站在伟人站过的地方，感受历史的重量。太平老街和黄兴路则是长沙最鲜活的市井烟火。</p>
+<blockquote>
+<p>⚠️ <strong>长沙饮食特别提醒</strong>：湖南菜全国最辣！点餐时一定要反复强调"完全不放辣椒"。推荐不辣美食：糖油粑粑、臭豆腐（原味）、蒜蓉口味虾、清汤米粉、肉丝馓子、刮凉粉（要求不放辣）</p>
+</blockquote>
+<hr />
+<h3 id="day-10-82-day2">Day 10 | 8月2日（周日）| 🏛️ 长沙Day2·省博+天心阁 → 🚂 夜火车去郑州</h3>
+<p><strong>🚇 市内交通</strong>：地铁+步行，全天约15元
+<strong>🚂 夜间交通</strong>：长沙 🚂 郑州（T370），22:06发→07:27+1到，硬卧约200元/人；郑州 🚄 洛阳龙门，约09:00发→09:40到，二等座约75元/人
+<strong>🏨 住宿</strong>：夜间火车上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐</td>
+<td>⚠️ 清汤米粉/包子，再次强调不放辣</td>
+</tr>
+<tr>
+<td>08:00-11:30</td>
+<td>🏛️ <strong>湖南省博物馆</strong></td>
+<td>马王堆汉墓陈列！辛追夫人保存2000多年完好如生，素纱禅衣、T形帛画震撼（免费，提前预约）</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 午餐：博物馆附近/天心阁周边</td>
+<td>⚠️ 不辣选择：糖油粑粑、肉丝粉、臭豆腐</td>
+</tr>
+<tr>
+<td>13:00-14:00</td>
+<td>🏯 <strong>天心阁</strong></td>
+<td>长沙古城标志，现存唯一古城墙遗址，明代城墙+清代阁楼（门票约30元）</td>
+</tr>
+<tr>
+<td>14:30-15:30</td>
+<td>🏯 <strong>杜甫江阁</strong></td>
+<td>湘江边的仿唐建筑，登阁远眺橘子洲和湘江（门票约20元）</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td>🎒 回酒店取行李</td>
+<td></td>
+</tr>
+<tr>
+<td>17:00-21:00</td>
+<td>🍽️ 晚餐+自由活动</td>
+<td>最后一餐长沙美食，⚠️ 记得不辣！21:00前往长沙站</td>
+</tr>
+<tr>
+<td>22:06</td>
+<td>🚂 出发→郑州</td>
+<td>T370，卧铺💤，约9小时</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：湖南省博物馆的马王堆汉墓是20世纪最重大的考古发现之一——辛追夫人2000多年后依然完好，素纱禅衣仅重49克，这是汉代文明的奇迹。天心阁是长沙古城墙的最后遗存，登阁可俯瞰长沙老城。</p>
+<blockquote>
+<p>📱 <strong>报平安</strong>：上火车前给家长发消息，告知明早到郑州转高铁去洛阳</p>
+<p>⚠️ <strong>长沙不辣饮食攻略</strong>：长沙两天点餐务必反复强调"完全不放辣椒"！推荐：糖油粑粑（甜）、臭豆腐（原味不辣）、蒜蓉口味虾、清汤米粉、肉丝馓子、刮凉粉（不放辣）、省博餐厅也有清淡选择</p>
+</blockquote>
+<hr />
+<h3 id="day-11-83">Day 11 | 8月3日（周一）| 🏛️ 洛阳·石窟古城</h3>
+<p><strong>🚂 到达</strong>：约07:27抵达郑州站，换乘高铁→约09:30抵达洛阳龙门站
+<strong>🏨 住宿</strong>：洛阳老城区，双床房约350元/间，2人AA</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:27</td>
+<td>抵达郑州站</td>
+<td>T370卧铺到达</td>
+</tr>
+<tr>
+<td>07:30-08:15</td>
+<td>🚇 郑州站→郑州东站</td>
+<td>地铁1号线约30分钟，或打车更快</td>
+</tr>
+<tr>
+<td>08:30</td>
+<td>🚄 高铁出发→洛阳龙门</td>
+<td>约30-40分钟车程，二等座约75元/人</td>
+</tr>
+<tr>
+<td>09:10</td>
+<td>抵达洛阳龙门站</td>
+<td></td>
+</tr>
+<tr>
+<td>09:30</td>
+<td>🍜 早餐：洛阳牛肉汤/羊肉汤</td>
+<td>人均10元，配饼丝</td>
+</tr>
+<tr>
+<td>10:00</td>
+<td>🎒 入住酒店放行李</td>
+<td></td>
+</tr>
+<tr>
+<td>10:30-12:30</td>
+<td>🗿 <strong>龙门石窟</strong></td>
+<td>世界文化遗产！卢舍那大佛、宾阳三洞、万佛洞（门票90元）</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>🍜 午餐：景区附近</td>
+<td>人均30元</td>
+</tr>
+<tr>
+<td>13:30-14:30</td>
+<td>🏛️ <strong>关林庙</strong></td>
+<td>关羽"首级"安葬地，忠义文化（门票40元）</td>
+</tr>
+<tr>
+<td>15:00-15:30</td>
+<td>🎒 回酒店短暂休息</td>
+<td></td>
+</tr>
+<tr>
+<td>16:00-18:30</td>
+<td>🏮 <strong>洛邑古城</strong></td>
+<td>免费！古风街区，穿汉服拍照的人超多，氛围感满分</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>🍽️ 晚餐：丽景门十字街夜市</td>
+<td>洛阳水席（连汤肉片等）、不翻汤、浆面条，人均40元</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>🌃 丽景门城楼夜景</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：龙门石窟的卢舍那大佛是唐朝雕塑巅峰，据传以武则天面容为原型——站在这尊17米高的佛像前，才能真正理解什么叫"震撼"。</p>
+<hr />
+<h3 id="day-12-84">Day 12 | 8月4日（周二）| 🛕 洛阳·千年古刹</h3>
+<p><strong>🚇 市内交通</strong>：公交/打车+步行
+<strong>🏨 住宿</strong>：同上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐：洛阳牛肉汤</td>
+<td>人均10元</td>
+</tr>
+<tr>
+<td>08:00-09:30</td>
+<td>🛕 <strong>白马寺</strong></td>
+<td>中国第一古刹，佛教传入中国后第一座官办寺院（门票35元）</td>
+</tr>
+<tr>
+<td>10:00-12:00</td>
+<td>🏛️ <strong>古墓博物馆</strong></td>
+<td>全国唯一古墓主题博物馆，搬复原了多座古代墓葬（免费）</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 午餐</td>
+<td>人均30元</td>
+</tr>
+<tr>
+<td>13:30-15:00</td>
+<td>🏛️ <strong>洛阳博物馆</strong></td>
+<td>夏商周青铜器、唐三彩（免费，提前预约）</td>
+</tr>
+<tr>
+<td>15:30-16:30</td>
+<td>🛍️ <strong>西工小街</strong></td>
+<td>洛阳市井生活，小吃街逛逛</td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🎒 回酒店休整</td>
+<td></td>
+</tr>
+<tr>
+<td>18:30-20:00</td>
+<td>🏯 <strong>明堂天堂</strong></td>
+<td>武则天时期的"万象神宫"复建，夜景壮观（外观免费，入内约120元，建议外观）</td>
+</tr>
+<tr>
+<td>20:00-20:30</td>
+<td>🏯 <strong>应天门</strong>（夜景灯光秀）</td>
+<td>隋唐洛阳城正南门，灯光秀免费</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：白马寺是佛教传入中国的第一站，古墓博物馆可以走进真正的古代墓室——这种体验别处找不到。</p>
+<blockquote>
+<p>📱 <strong>报平安</strong>：洛阳已游览大半，向家长汇报进度</p>
+</blockquote>
+<hr />
+<h3 id="day-13-85">Day 13 | 8月5日（周三）| ⛰️ 老君山·一日登顶</h3>
+<p><strong>🚌 交通</strong>：洛阳→老君山大巴（约2.5h），景区大巴或拼车约50元/人往返
+<strong>🎫 门票</strong>：100元 + 一级索道130元（往返）+ 二级索道80元（往返）≈ 310元/人
+<strong>🏨 住宿</strong>：洛阳市区，同一酒店</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05:00</td>
+<td>⏰ 起床！</td>
+<td></td>
+</tr>
+<tr>
+<td>05:30</td>
+<td>🚌 洛阳→老君山</td>
+<td>大巴约2.5h</td>
+</tr>
+<tr>
+<td>08:00</td>
+<td>抵达老君山景区</td>
+<td></td>
+</tr>
+<tr>
+<td>08:00-08:30</td>
+<td>🎫 购票 + 一级索道上山</td>
+<td>到达中天门</td>
+</tr>
+<tr>
+<td>08:30-09:00</td>
+<td>二级索道</td>
+<td>到达十里画屏入口</td>
+</tr>
+<tr>
+<td>09:00-12:00</td>
+<td>🏔️ <strong>十里画屏</strong></td>
+<td>悬崖栈道，云海翻腾，仙境般的花岗岩峰林</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 山上午餐</td>
+<td>泡面+小吃，人均30元（山上物价贵）</td>
+</tr>
+<tr>
+<td>12:30-14:00</td>
+<td>🏔️ <strong>南天门 → 老君庙 → 金殿 → 玉皇顶</strong></td>
+<td>海拔2217米！道教圣地，金殿在云若隐若现</td>
+</tr>
+<tr>
+<td>14:00-15:00</td>
+<td>📸 拍照 + 山顶环顾</td>
+<td>天气好可俯瞰八百里伏牛山</td>
+</tr>
+<tr>
+<td>15:00-16:00</td>
+<td>🚡 索道下山</td>
+<td></td>
+</tr>
+<tr>
+<td>16:00-18:30</td>
+<td>🚌 返回洛阳</td>
+<td></td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>🍽️ 晚餐：洛阳</td>
+<td>人均50元，补充体力</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td>🎒 回酒店收拾行李</td>
+<td>准备今晚卧铺去南京</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：老君山是道教始祖老子的修炼地，金殿群建在海拔2200米的山巅——云海之上，如同仙境。这是整趟旅程的自然之巅。</p>
+<blockquote>
+<p>⚠️ <strong>老君山注意</strong>：山上温差大（比山下低10°C左右），带一件外套；穿运动鞋；带够水和零食</p>
+</blockquote>
+<hr />
+<h3 id="day-14-86">Day 14 | 8月6日（周四）| 🏛️ 洛阳收尾 → 🚂 夜火车去南京</h3>
+<p><strong>🚂 夜间交通</strong>：洛阳 🚂 南京，推荐K558 22:36发→08:48+1到，硬卧约200元/人
+<strong>或</strong> D94 19:41发→03:21+1到，动卧约300元/人（更快更舒适）
+<strong>🏨 住宿</strong>：火车上</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐</td>
+<td></td>
+</tr>
+<tr>
+<td>08:00-11:00</td>
+<td>🏛️ <strong>隋唐大运河博物馆</strong></td>
+<td>大运河与世界遗产（免费，提前预约）</td>
+</tr>
+<tr>
+<td>11:30</td>
+<td>🍜 午餐：洛阳最后一餐</td>
+<td>人均40元</td>
+</tr>
+<tr>
+<td>12:30-14:00</td>
+<td>🎒 退房、寄存行李、洛阳站附近休整</td>
+<td></td>
+</tr>
+<tr>
+<td>14:00-16:00</td>
+<td>🛍️ 洛阳站附近逛逛 / 补购手信</td>
+<td></td>
+</tr>
+<tr>
+<td>16:00-18:00</td>
+<td>🍽️ 晚餐 + 休息</td>
+<td></td>
+</tr>
+<tr>
+<td>19:41/22:36</td>
+<td>🚂 洛阳→南京</td>
+<td>卧铺💤</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：大运河是世界上最长的人工河，了解它对中国经济文化的影响——这是活的历史课。</p>
+<blockquote>
+<p>📱 <strong>报平安</strong>：上火车前给家长发消息，告知明早到南京</p>
+</blockquote>
+<hr />
+<h3 id="day-15-87">Day 15 | 8月7日（周五）| 🏛️ 南京·铭记历史</h3>
+<p><strong>🚂 到达</strong>：约08:48抵达南京站
+<strong>🚇 市内交通</strong>：地铁+步行
+<strong>🚄 城际交通</strong>：南京 🚄 苏州（高铁约1h10min），二等座约100元/人，明天傍晚出发
+<strong>🏨 住宿</strong>：南京玄武区/鼓楼区（靠近地铁1号线/2号线沿线），双床房约350元/间，2人AA</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00</td>
+<td>抵达南京站</td>
+<td></td>
+</tr>
+<tr>
+<td>09:30</td>
+<td>🎒 酒店寄存行李</td>
+<td>或直接去景点</td>
+</tr>
+<tr>
+<td>10:00-12:30</td>
+<td>🕯️ <strong>南京大屠杀遇难同胞纪念馆</strong></td>
+<td>每个中国年轻人都应该来的地方（免费，提前预约）</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>🍜 午餐</td>
+<td>人均40元</td>
+</tr>
+<tr>
+<td>14:00-16:30</td>
+<td>🏔️ <strong>中山陵 + 音乐台 + 美龄宫</strong></td>
+<td>孙中山先生陵寝，392级台阶，梧桐大道（免费，预约）</td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🌿 <strong>梧桐大道</strong>漫步</td>
+<td>南京最浪漫的法桐隧道</td>
+</tr>
+<tr>
+<td>18:30</td>
+<td>🍽️ 晚餐：夫子庙附近</td>
+<td>鸭血粉丝汤、盐水鸭，人均50元</td>
+</tr>
+<tr>
+<td>19:30-21:00</td>
+<td>🏮 <strong>夫子庙 + 秦淮河 + 老门东</strong></td>
+<td>秦淮河夜景，江南贡院，老门东历史街区</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：纪念馆里的每一面墙、每一个名字都在诉说不该忘记的历史；中山陵的庄严肃穆让人肃然起敬——南京是教科书里的城市，亲临其境完全不同。</p>
+<hr />
+<h3 id="day-16-88">Day 16 | 8月8日（周六）| 🏛️ 南京补完 → 🚄 转场苏州</h3>
+<p><strong>🚄 城际交通</strong>：南京 🚄 苏州（高铁约1h10min），傍晚出发
+<strong>🏨 住宿</strong>：苏州</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐</td>
+<td>南京小笼包</td>
+</tr>
+<tr>
+<td>08:00-10:30</td>
+<td>🏛️ <strong>南京博物院</strong></td>
+<td>中国三大博物馆之一，民国馆超有沉浸感（免费，预约）</td>
+</tr>
+<tr>
+<td>10:30-11:30</td>
+<td>🛕 <strong>鸡鸣寺</strong></td>
+<td>南京最古老寺庙，登城墙远眺玄武湖（门票10元）</td>
+</tr>
+<tr>
+<td>11:30-12:30</td>
+<td>🏯 <strong>南京城墙</strong>（台城段）</td>
+<td>600年明代城墙，看玄武湖+紫金山（门票30元）</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>🍜 午餐</td>
+<td>人均40元</td>
+</tr>
+<tr>
+<td>13:30</td>
+<td>🎒 回酒店取行李</td>
+<td></td>
+</tr>
+<tr>
+<td>14:30-15:30</td>
+<td>🚄 南京→苏州</td>
+<td>高铁约1h</td>
+</tr>
+<tr>
+<td>16:00</td>
+<td>入住苏州酒店</td>
+<td></td>
+</tr>
+<tr>
+<td>17:00-18:30</td>
+<td>🌊 <strong>金鸡湖 + 东方之门</strong></td>
+<td>苏州工业园区现代面，"大秋裤"打卡</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>🍽️ 晚餐：苏州</td>
+<td>苏式松鼠桂鱼、响油鳝糊，人均60元</td>
+</tr>
+<tr>
+<td>20:00</td>
+<td>🌃 金鸡湖夜景</td>
+<td>音乐喷泉（周末开放）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：南京博物院的民国馆让你穿越回1930年代；从南京到苏州，从厚重历史到精致园林——两种截然不同的江南。</p>
+<hr />
+<h3 id="day-17-89">Day 17 | 8月9日（周日）| 🏯 苏州·园林水乡</h3>
+<p><strong>🚇 市内交通</strong>：公交/打车+步行+游船
+<strong>🚄 城际交通</strong>：苏州 🚄 烟台（高铁/动车，参考5-6h），晚上出发
+<strong>🏨 住宿</strong>：夜间火车/动车上（动卧约400元）或早班高铁</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>🥣 早餐：苏式汤面</td>
+<td>人均12元</td>
+</tr>
+<tr>
+<td>07:30-09:30</td>
+<td>🌿 <strong>拙政园</strong></td>
+<td>中国四大名园之首！假山池塘亭台，移步换景（门票70元）</td>
+</tr>
+<tr>
+<td>09:30-11:00</td>
+<td>🏛️ <strong>苏州博物馆</strong></td>
+<td>贝聿铭封山之作，建筑本身就是艺术品（免费，预约）</td>
+</tr>
+<tr>
+<td>11:00-12:00</td>
+<td>🏘️ <strong>平江路</strong></td>
+<td>2500年历史的水乡古街，小桥流水人家</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍜 午餐：平江路</td>
+<td>人均40元</td>
+</tr>
+<tr>
+<td>13:00-14:30</td>
+<td>🌿 <strong>留园</strong></td>
+<td>中国四大名园之二，精巧程度不输拙政园（门票45元）</td>
+</tr>
+<tr>
+<td>15:00-16:30</td>
+<td>🏯 <strong>虎丘</strong></td>
+<td>"吴中第一名胜"，苏东坡说"到苏州不游虎丘乃憾事也"（门票60元）</td>
+</tr>
+<tr>
+<td>16:30-17:30</td>
+<td>🛕 <strong>寒山寺</strong></td>
+<td>"姑苏城外寒山寺，夜半钟声到客船"（门票20元）</td>
+</tr>
+<tr>
+<td>18:00-19:00</td>
+<td>🍽️ 晚餐：山塘街</td>
+<td>人均50元</td>
+</tr>
+<tr>
+<td>19:00-20:00</td>
+<td>🚣 <strong>山塘街</strong>夜游</td>
+<td>"七里山塘到虎丘"，夜景极美</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>🚉 苏州站</td>
+<td>准备出发</td>
+</tr>
+<tr>
+<td>21:00+</td>
+<td>🚄 苏州→烟台</td>
+<td>动卧或次日早班高铁</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：苏州园林是世界文化遗产，拙政园的借景手法、留园的空间转换、贝聿铭在苏博的光影设计——每一处都是美学的极致。</p>
+<hr />
+<h3 id="day-18-810">Day 18 | 8月10日（周一）| 🌊 烟台 → 威海·双城海岸线</h3>
+<p><strong>🚄 到达</strong>：早上抵达烟台站
+<strong>🚃 城际交通</strong>：烟台 🚃 威海（城际列车约1h），票价约30元
+<strong>🏨 住宿</strong>：夜间渡轮上（威海→大连，21:30发→05:00+1到，三等约280-310元/人）</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07:00</td>
+<td>抵达烟台站</td>
+<td>在火车站附近早餐</td>
+</tr>
+<tr>
+<td>08:00-09:00</td>
+<td>🏙️ <strong>朝阳街</strong></td>
+<td>烟台百年老街，近现代建筑群</td>
+</tr>
+<tr>
+<td>09:00-10:30</td>
+<td>⛰️ <strong>烟台山</strong></td>
+<td>灯塔、领事馆旧址群、海景（门票50元）</td>
+</tr>
+<tr>
+<td>10:30-11:30</td>
+<td>🏰 <strong>东炮台</strong></td>
+<td>清末海防炮台，渤海湾风光</td>
+</tr>
+<tr>
+<td>11:30-12:30</td>
+<td>🍽️ 午餐：渔人码头</td>
+<td>海鲜大餐！人均70元</td>
+</tr>
+<tr>
+<td>12:30-13:30</td>
+<td>🚢 <strong>渔人码头 + 港口</strong></td>
+<td>看渔船、海风、烟台港区全景</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td>🚃 烟台→威海</td>
+<td>城际列车约1h</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td>抵达威海</td>
+<td></td>
+</tr>
+<tr>
+<td>15:00-16:00</td>
+<td>📸 <strong>火炬八街</strong></td>
+<td>网红下坡路直通大海，超美取景地</td>
+</tr>
+<tr>
+<td>16:00-17:00</td>
+<td>🪨 <strong>猫头山</strong></td>
+<td>海蚀地貌，奇石怪松</td>
+</tr>
+<tr>
+<td>17:00-18:00</td>
+<td>🍽️ 晚餐：威海海鲜</td>
+<td>人均60元</td>
+</tr>
+<tr>
+<td>18:30</td>
+<td>🎒 前往威海港</td>
+<td></td>
+</tr>
+<tr>
+<td>19:00-20:30</td>
+<td>🌊 <strong>威海港公园</strong></td>
+<td>海边散步，等待渡轮</td>
+</tr>
+<tr>
+<td>21:30</td>
+<td>🚢 威海→大连（渡轮）</td>
+<td>三等舱约280-310元/人，7.5小时海上旅程💤</td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：烟台到威海的海岸线是中国北方最美的海岸之一；晚上坐渡轮跨越渤海海峡——在海上过夜，醒来就在另一座城市。</p>
+<blockquote>
+<p>⚠️ <strong>渡轮提示</strong>：提前在"渤海船票"微信小程序购票；三等舱/三等A舱性价比高（6-8人间）；带洗漱用品和换洗衣服上船</p>
+</blockquote>
+<hr />
+<h3 id="day-19-811">Day 19 | 8月11日（周二）| 🌊 大连·浪漫之都 → 🏠 回家</h3>
+<p><strong>🚢 到达</strong>：约05:00抵达大连港
+<strong>🚇 市内交通</strong>：地铁+公交+步行
+<strong>🚄 城际交通</strong>：大连 🚄 长春（高铁约3.5-4h），二等座约280元/人</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>行程</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05:00</td>
+<td>抵达大连港</td>
+<td>在火车站/酒店附近吃早餐、休整</td>
+</tr>
+<tr>
+<td>07:00</td>
+<td>🎒 寄存行李</td>
+<td></td>
+</tr>
+<tr>
+<td>08:00-09:30</td>
+<td>🌊 <strong>星海广场</strong></td>
+<td>亚洲最大城市广场！看海、看桥、感受开阔</td>
+</tr>
+<tr>
+<td>09:30-10:30</td>
+<td>🌉 <strong>星海湾跨海大桥</strong></td>
+<td>壮观的海上大桥，最佳观景点在星海广场</td>
+</tr>
+<tr>
+<td>10:30-12:00</td>
+<td>🏖️ <strong>银沙滩 + 莲花山观景台</strong></td>
+<td>碧海银沙，登高俯瞰大连全景</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>🍽️ 午餐：大连海鲜</td>
+<td>人均60元，大连海参、海鲜烧烤</td>
+</tr>
+<tr>
+<td>13:30-15:00</td>
+<td>🚢 <strong>大连渔人码头</strong></td>
+<td>欧式建筑群+渔船港湾，文艺气息</td>
+</tr>
+<tr>
+<td>15:00-16:00</td>
+<td>🏘️ <strong>威尼斯水城</strong></td>
+<td>东方威尼斯，运河+欧式建筑，拍照圣地</td>
+</tr>
+<tr>
+<td>16:00-16:30</td>
+<td>🏛️ <strong>达沃斯中心</strong>（外观）</td>
+<td>夏季达沃斯永久举办地</td>
+</tr>
+<tr>
+<td>16:30</td>
+<td>🎒 取行李，前往大连站</td>
+<td></td>
+</tr>
+<tr>
+<td>17:00-21:00</td>
+<td>🚄 大连→长春</td>
+<td>高铁约4小时</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>🏠 <strong>抵达长春！19天旅行圆满结束！</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>🌟 见世面亮点</strong>：大连是一座充满异域风情的城市——俄式建筑、日本风情、欧式广场交织在一起；星海广场的开阔让人心胸豁达。在最后一天看海、看城，带着满满回忆回家。</p>
+<blockquote>
+<p>📱 <strong>报平安</strong>：到家啦！给家长发最终行程总结</p>
+</blockquote>
+<hr />
+<h2 id="_6">💰 预算明细（不含机票）</h2>
+<h3 id="_7">费用分摊原则</h3>
+<ul>
+<li><strong>华南段（Day 1-8，8天）</strong>：3人（尹成宇、刘家诚、阚文泽）共同承担，各付1/3</li>
+<li><strong>其他段（Day 9-19，11天）</strong>：2人（尹成宇、刘家诚）共同承担，各付1/2</li>
+<li><strong>住宿</strong>：全程3人1间/2人1间，按实际人数AA</li>
+<li><strong>广州→长沙卧铺</strong>：3人同乘，归入华南段费用</li>
+</ul>
+<hr />
+<h3 id="day-1-83aa">一、华南段预算（Day 1-8，3人AA）</h3>
+<h4 id="_8">城际交通</h4>
+<table>
+<thead>
+<tr>
+<th>段落</th>
+<th>方式</th>
+<th>参考价格（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深圳→香港</td>
+<td>地铁（福田口岸）</td>
+<td>15</td>
+</tr>
+<tr>
+<td>香港→深圳</td>
+<td>地铁返程</td>
+<td>15</td>
+</tr>
+<tr>
+<td>深圳→澳门</td>
+<td>巴士（港珠澳大桥金巴）</td>
+<td>80</td>
+</tr>
+<tr>
+<td>澳门→珠海→广州</td>
+<td>步行过关+城际列车</td>
+<td>90</td>
+</tr>
+<tr>
+<td>广州→长沙</td>
+<td>卧铺火车（Z802）</td>
+<td>150</td>
+</tr>
+<tr>
+<td><strong>小计</strong></td>
+<td></td>
+<td><strong>350</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="_9">市内交通</h4>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>计算</th>
+<th>金额（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>地铁/公交/打车</td>
+<td>约15元/天 × 8天</td>
+<td>120</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_10">住宿</h4>
+<table>
+<thead>
+<tr>
+<th>城市</th>
+<th>晚数</th>
+<th>每间均价</th>
+<th>每人费用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深圳</td>
+<td>4晚（Day 1-4）</td>
+<td>350元</td>
+<td>467元</td>
+</tr>
+<tr>
+<td>广州</td>
+<td>3晚（Day 5-7）</td>
+<td>350元</td>
+<td>350元</td>
+</tr>
+<tr>
+<td><strong>小计</strong></td>
+<td><strong>7晚（1间，3人AA）</strong></td>
+<td></td>
+<td><strong>817</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 7月23日提前到达当晚住宿（Day 0）不计入预算，由家长另行支付</p>
+</blockquote>
+<h4 id="_11">餐饮</h4>
+<table>
+<thead>
+<tr>
+<th>餐次</th>
+<th>日均</th>
+<th>8天合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>三餐+零食</td>
+<td>约80元/天</td>
+<td>640</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_12">门票</h4>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>票价（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>陈家祠</td>
+<td>10</td>
+</tr>
+<tr>
+<td>南越王博物馆</td>
+<td>10</td>
+</tr>
+<tr>
+<td>中山纪念堂</td>
+<td>10</td>
+</tr>
+<tr>
+<td>珠江夜游</td>
+<td>80</td>
+</tr>
+<tr>
+<td>广州塔（登塔）</td>
+<td>150</td>
+</tr>
+<tr>
+<td>六榕寺</td>
+<td>5</td>
+</tr>
+<tr>
+<td><strong>小计</strong></td>
+<td><strong>265</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="_13">购物 &amp; 应急</h4>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>金额（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>购物（深圳大疆+香港纪念品+手信）</td>
+<td>500</td>
+</tr>
+<tr>
+<td>应急</td>
+<td>150</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_14">💰 华南段汇总（每人）</h4>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>金额（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>城际交通</td>
+<td>350</td>
+</tr>
+<tr>
+<td>市内交通</td>
+<td>120</td>
+</tr>
+<tr>
+<td>住宿</td>
+<td>817</td>
+</tr>
+<tr>
+<td>餐饮</td>
+<td>640</td>
+</tr>
+<tr>
+<td>门票</td>
+<td>265</td>
+</tr>
+<tr>
+<td>购物</td>
+<td>500</td>
+</tr>
+<tr>
+<td>应急</td>
+<td>150</td>
+</tr>
+<tr>
+<td><strong>华南段人均总计</strong></td>
+<td><strong>2,842</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 7月23日提前到达当晚住宿（约350元/间）不计入上述预算，由家长另行支付</p>
+</blockquote>
+<hr />
+<h3 id="day-9-192aa">二、其他段预算（Day 9-19，2人AA）</h3>
+<h4 id="_15">城际交通</h4>
+<table>
+<thead>
+<tr>
+<th>段落</th>
+<th>方式</th>
+<th>参考价格（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>长沙→郑州（T370卧铺）+ 郑州→洛阳龙门（高铁）</td>
+<td>卧铺200 + 高铁75</td>
+<td>275</td>
+</tr>
+<tr>
+<td>洛阳→老君山</td>
+<td>大巴往返</td>
+<td>100</td>
+</tr>
+<tr>
+<td>洛阳→南京</td>
+<td>卧铺/动卧火车</td>
+<td>250</td>
+</tr>
+<tr>
+<td>南京→苏州</td>
+<td>高铁</td>
+<td>100</td>
+</tr>
+<tr>
+<td>苏州→烟台</td>
+<td>高铁/动卧</td>
+<td>450</td>
+</tr>
+<tr>
+<td>烟台→威海</td>
+<td>城际列车</td>
+<td>30</td>
+</tr>
+<tr>
+<td>威海→大连</td>
+<td>渡轮（三等）</td>
+<td>300</td>
+</tr>
+<tr>
+<td>大连→长春</td>
+<td>高铁</td>
+<td>280</td>
+</tr>
+<tr>
+<td><strong>小计</strong></td>
+<td></td>
+<td><strong>1,785</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="_16">市内交通</h4>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>计算</th>
+<th>金额（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>地铁/公交/打车</td>
+<td>约15元/天 × 11天</td>
+<td>165</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_17">住宿</h4>
+<table>
+<thead>
+<tr>
+<th>城市</th>
+<th>晚数</th>
+<th>每间均价</th>
+<th>每人费用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>长沙</td>
+<td>1晚（Day 9）</td>
+<td>350元</td>
+<td>175元</td>
+</tr>
+<tr>
+<td>洛阳</td>
+<td>3晚（Day 11-13）</td>
+<td>350元</td>
+<td>525元</td>
+</tr>
+<tr>
+<td>南京</td>
+<td>1晚（Day 15）</td>
+<td>350元</td>
+<td>175元</td>
+</tr>
+<tr>
+<td>苏州</td>
+<td>1晚（Day 16）</td>
+<td>350元</td>
+<td>175元</td>
+</tr>
+<tr>
+<td>大连</td>
+<td>1晚（Day 18前，如需要）</td>
+<td>350元</td>
+<td>175元</td>
+</tr>
+<tr>
+<td>火车/渡轮（无需住宿）</td>
+<td>4晚</td>
+<td>0元</td>
+<td>0元</td>
+</tr>
+<tr>
+<td><strong>小计</strong></td>
+<td><strong>7晚酒店（1间，2人AA）</strong></td>
+<td></td>
+<td><strong>1,225</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="_18">餐饮</h4>
+<table>
+<thead>
+<tr>
+<th>餐次</th>
+<th>日均</th>
+<th>11天合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>三餐+零食</td>
+<td>约73元/天</td>
+<td>800</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_19">门票</h4>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>票价（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>岳麓书院</td>
+<td>40</td>
+</tr>
+<tr>
+<td>湖南省博物馆</td>
+<td>免费</td>
+</tr>
+<tr>
+<td>天心阁</td>
+<td>30</td>
+</tr>
+<tr>
+<td>杜甫江阁</td>
+<td>20</td>
+</tr>
+<tr>
+<td>龙门石窟</td>
+<td>90</td>
+</tr>
+<tr>
+<td>白马寺</td>
+<td>35</td>
+</tr>
+<tr>
+<td>老君山门票+索道</td>
+<td>310</td>
+</tr>
+<tr>
+<td>鸡鸣寺+城墙</td>
+<td>40</td>
+</tr>
+<tr>
+<td>拙政园</td>
+<td>70</td>
+</tr>
+<tr>
+<td>留园</td>
+<td>45</td>
+</tr>
+<tr>
+<td>虎丘</td>
+<td>60</td>
+</tr>
+<tr>
+<td>寒山寺</td>
+<td>20</td>
+</tr>
+<tr>
+<td>烟台山</td>
+<td>50</td>
+</tr>
+<tr>
+<td>渡轮舱位升级（可选）</td>
+<td>30</td>
+</tr>
+<tr>
+<td><strong>小计</strong></td>
+<td><strong>870</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="_20">购物 &amp; 应急</h4>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>金额（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>购物（各地手信+纪念品）</td>
+<td>400</td>
+</tr>
+<tr>
+<td>应急</td>
+<td>118</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_21">💰 其他段汇总（每人）</h4>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>金额（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>城际交通</td>
+<td>1,785</td>
+</tr>
+<tr>
+<td>市内交通</td>
+<td>165</td>
+</tr>
+<tr>
+<td>住宿</td>
+<td>1,225</td>
+</tr>
+<tr>
+<td>餐饮</td>
+<td>800</td>
+</tr>
+<tr>
+<td>门票</td>
+<td>870</td>
+</tr>
+<tr>
+<td>购物</td>
+<td>400</td>
+</tr>
+<tr>
+<td>应急</td>
+<td>118</td>
+</tr>
+<tr>
+<td><strong>其他段人均总计</strong></td>
+<td><strong>5,198</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>💡 其他段住宿覆盖长沙（1晚）、洛阳（3晚）、南京（1晚）、苏州（1晚）、大连（1晚）共7晚酒店，2人AA每人175元/晚。</p>
+</blockquote>
+<hr />
+<h3 id="_22">💰 每人最终费用（不含机票）</h3>
+<table>
+<thead>
+<tr>
+<th>人员</th>
+<th>华南段（8天）</th>
+<th>其他段（11天）</th>
+<th><strong>全程总计</strong></th>
+<th>预算上限</th>
+<th>余额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>尹成宇</strong></td>
+<td>2,842</td>
+<td>5,198</td>
+<td><strong>8,040</strong></td>
+<td>8,000</td>
+<td>-40</td>
+</tr>
+<tr>
+<td><strong>刘家诚</strong></td>
+<td>2,842</td>
+<td>5,198</td>
+<td><strong>8,040</strong></td>
+<td>8,000</td>
+<td>-40</td>
+</tr>
+<tr>
+<td><strong>阚文泽</strong></td>
+<td>2,842</td>
+<td>—</td>
+<td><strong>2,842</strong></td>
+<td>无预算上限</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>统计项</th>
+<th>金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尹成宇+刘家诚费用合计</td>
+<td>16,080元</td>
+</tr>
+<tr>
+<td>阚文泽费用</td>
+<td>2,842元</td>
+</tr>
+<tr>
+<td>三人费用总计</td>
+<td>18,922元</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>尹成宇、刘家诚</strong>：全程人均8,040元，略超预算40元（因长沙→郑州中转方案比直达多40元），两人总预算16,080元（不含机票）。
+✅ <strong>阚文泽</strong>：仅华南段8天，人均2,842元（3人AA），无预算上限。
+💡 机票（长春→深圳、大连→长春）约1,200-1,500元/人，需家长另行支付，不含在上述预算中。
+💡 <strong>额外费用</strong>：7月23日提前到达深圳当晚住宿（约350元/间）不计入上述预算，由家长另行支付。</p>
+</blockquote>
+<hr />
+<h2 id="_23">🔒 安全注意事项</h2>
+<h3 id="15">🏨 15岁未成年人入住酒店解决方案</h3>
+<p>根据《未成年人保护法》第五十七条，未满16周岁不能独自入住酒店。<strong>解决方案</strong>：</p>
+<ol>
+<li><strong>家长书面授权书</strong>（必须准备！）</li>
+<li>每位同学准备一份，由父母双方签字</li>
+<li>内容包括：同意孩子独立旅行、入住酒店、紧急联系电话</li>
+<li>
+<p>附上父母身份证复印件</p>
+</li>
+<li>
+<p><strong>选择友好型酒店</strong></p>
+</li>
+<li>提前致电酒店确认政策（优先连锁品牌：如家、汉庭、7天）</li>
+<li>说明情况：3名/2名15岁青少年结伴旅行，持有家长授权</li>
+<li>
+<p>部分酒店可能要求视频通话确认家长身份</p>
+</li>
+<li>
+<p><strong>备选方案</strong></p>
+</li>
+<li>如部分酒店拒绝，可考虑正规民宿（通过平台预订，与房东沟通）</li>
+<li>
+<p>或请家长帮忙远程预订，前台出示预订确认+授权书</p>
+</li>
+<li>
+<p><strong>必备证件</strong></p>
+</li>
+<li>本人身份证（必须！）</li>
+<li>户口本复印件</li>
+<li>家长书面授权书（含联系方式）</li>
+<li>家长身份证复印件</li>
+</ol>
+<h3 id="_24">🛡️ 旅行安全守则</h3>
+<table>
+<thead>
+<tr>
+<th>守则</th>
+<th>具体做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>每日报平安</strong></td>
+<td>每天晚上21:00前，2人中1人在群里发定位+当日简报给家长</td>
+</tr>
+<tr>
+<td><strong>手机保持畅通</strong></td>
+<td>充电宝随身带，保证手机全天有电</td>
+</tr>
+<tr>
+<td><strong>财务安全</strong></td>
+<td>现金分开放，每人各带一部分；银行卡/微信/支付宝各备一种</td>
+</tr>
+<tr>
+<td><strong>交通安全</strong></td>
+<td>不打黑车；地铁/公交为主；打车用正规平台（滴滴）</td>
+</tr>
+<tr>
+<td><strong>饮食安全</strong></td>
+<td>不喝生水、不吃路边不洁食品；随身携带肠胃药</td>
+</tr>
+<tr>
+<td><strong>住宿安全</strong></td>
+<td>入住后锁好门；不在房间给陌生人开门；记住消防通道位置</td>
+</tr>
+<tr>
+<td><strong>互相照应</strong></td>
+<td>2人行动不分开；如需分开（如上厕所），至少知道对方在哪</td>
+</tr>
+<tr>
+<td><strong>紧急联系</strong></td>
+<td>手机存好：家长电话、110（报警）、120（急救）、12345（市民热线）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_25">🚨 应急预案</h3>
+<table>
+<thead>
+<tr>
+<th>情况</th>
+<th>处理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>迷路</td>
+<td>原地不动，打开地图定位，联系同伴/家长</td>
+</tr>
+<tr>
+<td>丢失身份证</td>
+<td>去当地派出所办临时身份证明</td>
+</tr>
+<tr>
+<td>生病</td>
+<td>就近去医院，拨打家长电话</td>
+</tr>
+<tr>
+<td>错过火车</td>
+<td>改签/购买下一班，通知家长</td>
+</tr>
+<tr>
+<td>资金不足</td>
+<td>联系家长转账（微信/支付宝）</td>
+</tr>
+<tr>
+<td>被拒绝入住</td>
+<td>换一家酒店/出示家长授权书/联系家长协助</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_26">🇭🇰🇲🇴 港澳通行注意事项</h2>
+<h3 id="_27">出发前准备</h3>
+<table>
+<thead>
+<tr>
+<th>事项</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>港澳通行证</strong></td>
+<td>✅ 已办好（确认有效期覆盖到2026年8月之后）</td>
+</tr>
+<tr>
+<td><strong>香港签注</strong></td>
+<td>✅ 确认有1次有效香港签注</td>
+</tr>
+<tr>
+<td><strong>澳门签注</strong></td>
+<td>✅ 确认有1次有效澳门签注</td>
+</tr>
+<tr>
+<td><strong>签注类型</strong></td>
+<td>个人旅游签注（G签）或团队旅游签注（L签）均可</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_28">过关注意</h3>
+<table>
+<thead>
+<tr>
+<th>口岸</th>
+<th>通关时间</th>
+<th>推荐路线</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>福田口岸</strong></td>
+<td>6:30-22:30</td>
+<td>深圳→香港（去旺角/尖沙咀最近）</td>
+</tr>
+<tr>
+<td><strong>拱北口岸</strong></td>
+<td>6:00-次日1:00</td>
+<td>澳门→珠海（步行过关）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_29">香港注意</h3>
+<ul>
+<li><strong>货币</strong>：建议换少量港币现金（200-300HKD），大部分地方支持支付宝/微信</li>
+<li><strong>交通</strong>：购买八达通卡（地铁/巴士/便利店通用），约150HKD（含50押金）</li>
+<li><strong>手机上网</strong>：提前购买香港流量包（运营商APP购买1日/3日包）</li>
+<li><strong>22:30前</strong>必须从福田口岸回深圳（超过则需走皇岗口岸）</li>
+</ul>
+<h3 id="_30">澳门注意</h3>
+<ul>
+<li><strong>货币</strong>：澳门通用港币和人民币，大部分商户支持支付宝/微信</li>
+<li><strong>交通</strong>：赌场免费发财车是最佳交通工具！</li>
+<li><strong>年龄限制</strong>：未满21岁不能进入赌场（但可以参观大堂区域）</li>
+<li><strong>当天往返</strong>：港澳签注各消耗1次，注意次数</li>
+</ul>
+<hr />
+<h2 id="_31">🎒 行前准备清单</h2>
+<h3 id="_32">📄 证件文件</h3>
+<ul>
+<li>[ ] 身份证原件（3人各1张）</li>
+<li>[ ] 港澳通行证（含有效签注）</li>
+<li>[ ] 户口本复印件（备用）</li>
+<li>[ ] 家长书面授权书 × 3份（每份含：父母签字、联系方式、同意入住酒店声明）</li>
+<li>[ ] 家长身份证复印件 × 3份</li>
+<li>[ ] 火车票/机票确认单（电子版+纸质备份）</li>
+<li>[ ] 酒店预订确认单（打印纸质版）</li>
+</ul>
+<h3 id="_33">💰 财务准备</h3>
+<ul>
+<li>[ ] 现金：每人500-800元（小面额为主）</li>
+<li>[ ] 银行卡：父母名下副卡或自己借记卡</li>
+<li>[ ] 微信/支付宝：确保余额充足，绑定银行卡</li>
+<li>[ ] 港币现金：200-300HKD/人（香港用）</li>
+<li>[ ] 八达通卡：到香港后购买</li>
+</ul>
+<h3 id="_34">👕 衣物装备</h3>
+<ul>
+<li>[ ] 短袖T恤 × 6-8件（速干材质最佳）</li>
+<li>[ ] 长裤 × 3-4条（薄款）</li>
+<li>[ ] 短裤 × 2-3条</li>
+<li>[ ] 薄外套 × 1件（老君山山顶/空调车厢用）</li>
+<li>[ ] 运动鞋 × 1双（舒适！日均2-3万步）</li>
+<li>[ ] 拖鞋 × 1双（酒店/渡轮用）</li>
+<li>[ ] 内衣裤 × 19套（或带够一次性的）</li>
+<li>[ ] 袜子 × 8双</li>
+<li>[ ] 遮阳帽 × 1顶</li>
+<li>[ ] 墨镜 × 1副</li>
+</ul>
+<h3 id="_35">🧴 日用品</h3>
+<ul>
+<li>[ ] 防晒霜（SPF50+，7-8月必带！）</li>
+<li>[ ] 雨伞/雨衣（南方夏季多雨）</li>
+<li>[ ] 充电宝 × 1（20000mAh推荐）</li>
+<li>[ ] 充电线</li>
+<li>[ ] 洗漱用品（旅行装）</li>
+<li>[ ] 水杯（随身带，随时补水）</li>
+<li>[ ] 纸巾/湿巾</li>
+</ul>
+<h3 id="_36">💊 药品</h3>
+<ul>
+<li>[ ] 肠胃药（水土不服）</li>
+<li>[ ] 感冒药</li>
+<li>[ ] 创可贴</li>
+<li>[ ] 防蚊液</li>
+<li>[ ] 晕车/晕船药</li>
+<li>[ ] 退热贴</li>
+<li>[ ] 个人常用药</li>
+</ul>
+<h3 id="_37">📱 电子设备</h3>
+<ul>
+<li>[ ] 手机 + 充电器</li>
+<li>[ ] 充电宝</li>
+<li>[ ] 耳机</li>
+<li>[ ] 相机（可选）</li>
+</ul>
+<h3 id="app">🗺️ APP准备</h3>
+<ul>
+<li>[ ] 12306（火车票）</li>
+<li>[ ] 高德/百度地图</li>
+<li>[ ] 滴滴出行</li>
+<li>[ ] 美团/大众点评（找餐厅）</li>
+<li>[ ] 携程/去哪儿（酒店+景点门票）</li>
+<li>[ ] 微信/支付宝（确保可用）</li>
+<li>[ ] "渤海船票"小程序（渡轮购票）</li>
+</ul>
+<h3 id="_38">🎫 提前预约项目</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>预约方式</th>
+<th>提前天数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>南京大屠杀遇难同胞纪念馆</td>
+<td>官方公众号</td>
+<td>至少7天</td>
+</tr>
+<tr>
+<td>南京博物院</td>
+<td>官方公众号</td>
+<td>至少3天</td>
+</tr>
+<tr>
+<td>广东省博物馆</td>
+<td>官方公众号</td>
+<td>至少3天</td>
+</tr>
+<tr>
+<td>湖南省博物馆</td>
+<td>官方公众号</td>
+<td>至少3天</td>
+</tr>
+<tr>
+<td>中山陵</td>
+<td>"钟山风景区"公众号</td>
+<td>至少1天</td>
+</tr>
+<tr>
+<td>苏州博物馆</td>
+<td>官方小程序</td>
+<td>至少3天</td>
+</tr>
+<tr>
+<td>龙门石窟</td>
+<td>"龙门石窟"公众号</td>
+<td>至少1天</td>
+</tr>
+<tr>
+<td>老君山</td>
+<td>美团/携程</td>
+<td>至少1天</td>
+</tr>
+<tr>
+<td>广州塔</td>
+<td>官方小程序</td>
+<td>至少1天</td>
+</tr>
+<tr>
+<td>天心阁</td>
+<td>官方公众号</td>
+<td>至少1天</td>
+</tr>
+<tr>
+<td>火车票（全程）</td>
+<td>12306</td>
+<td>提前15天开售</td>
+</tr>
+<tr>
+<td>渡轮船票</td>
+<td>"渤海船票"小程序</td>
+<td>提前7-10天</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_39">🗺️ 全程景点覆盖检查</h2>
+<h3 id="_40">✅ 用户清单中的景点已全部安排</h3>
+<table>
+<thead>
+<tr>
+<th>城市</th>
+<th>已安排景点</th>
+<th>日期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>深圳</strong></td>
+<td>东门老街 ✅ 万象城 ✅ 深圳湾 ✅ 人才公园 ✅ 海上世界 ✅ 大疆旗舰店 ✅ 华强北 ✅ 卓越中心 ✅ 莲花山公园 ✅ 钟书阁 ✅ 万象天地 ✅ 岗厦北站 ✅</td>
+<td>Day 1-3</td>
+</tr>
+<tr>
+<td><strong>香港</strong></td>
+<td>旺角 ✅ 油麻地 ✅ 尖沙咀 ✅ 维多利亚港 ✅ 重庆大厦<em> ✅ 星光大道 ✅ 天星小轮 ✅ 坚尼地城 ✅ 铜锣湾</em> ✅ 金紫荆广场 ✅ 太平山 ✅ 中环摩天轮* ✅</td>
+<td>Day 4</td>
+</tr>
+<tr>
+<td><strong>澳门</strong></td>
+<td>新葡京<em> ✅外观 玫瑰圣母院 ✅ 大三巴 ✅ 疯堂斜巷 ✅ 东望洋新街 ✅ 渔人码头</em> ✅ 永利澳门* ✅ 澳门银河 ✅ 官也街 ✅ 威尼斯人 ✅ 巴黎人 ✅ 伦敦人 ✅ 永利皇宫 ✅</td>
+<td>Day 5</td>
+</tr>
+<tr>
+<td><strong>广州</strong></td>
+<td>沙面 ✅ 陈家祠 ✅ 永庆坊 ✅ <strong>黄埔军校</strong> ✅ 石室圣心大教堂 ✅ 北京路步行街 ✅ 大佛古寺 ✅ 农讲所 ✅ 南越王博物馆 ✅ 中山纪念堂 ✅ 广州塔 ✅ 荔枝湾涌 ✅ 上下九 ✅ 六榕寺 ✅ 广东省博物馆 ✅ 花城广场 ✅ 海心沙 ✅ 珠江夜游 ✅</td>
+<td>Day 6-8</td>
+</tr>
+<tr>
+<td><strong>长沙</strong></td>
+<td>橘子洲 ✅ 岳麓山 ✅ 岳麓书院 ✅ 爱晚亭 ✅ 湖南大学 ✅ 湖南省博物馆 ✅ 太平老街 ✅ 杜甫江阁 ✅ 黄兴路步行街 ✅ 天心阁 ✅ 坡子街/火宫殿 ✅</td>
+<td>Day 9-10</td>
+</tr>
+<tr>
+<td><strong>洛阳</strong></td>
+<td>龙门石窟 ✅ 关林庙 ✅ 洛邑古城 ✅ 丽景门 ✅ 十字街 ✅ 白马寺 ✅ 古墓博物馆 ✅ 洛阳博物馆 ✅ 西工小街 ✅ 明堂天堂 ✅ 应天门 ✅ 隋唐大运河博物馆 ✅</td>
+<td>Day 11-14</td>
+</tr>
+<tr>
+<td><strong>老君山</strong></td>
+<td>检票中心 ✅ 一级索道 ✅ 中天门 ✅ 十里画屏 ✅ 南天门 ✅ 老君庙 ✅ 玉皇顶 ✅ 金殿 ✅</td>
+<td>Day 13</td>
+</tr>
+<tr>
+<td><strong>南京</strong></td>
+<td>鸡鸣寺 ✅ 南京城墙 ✅ 遇难同胞纪念馆 ✅ 老门东 ✅ 夫子庙 ✅ 秦淮河 ✅ 美龄宫 ✅ 中山陵 ✅ 音乐台 ✅ 南京博物院 ✅ 梧桐大道 ✅</td>
+<td>Day 15-16</td>
+</tr>
+<tr>
+<td><strong>苏州</strong></td>
+<td>拙政园 ✅ 苏州博物馆 ✅ 平江路 ✅ 留园 ✅ 虎丘 ✅ 寒山寺 ✅ 山塘街 ✅ 金鸡湖 ✅ 东方之门 ✅</td>
+<td>Day 17</td>
+</tr>
+<tr>
+<td><strong>烟台/威海</strong></td>
+<td>朝阳街 ✅ 烟台山 ✅ 东炮台 ✅ 渔人码头 ✅ 港口 ✅ 火炬八街 ✅ 猫头山 ✅ 威海港公园 ✅</td>
+<td>Day 18</td>
+</tr>
+<tr>
+<td><strong>大连</strong></td>
+<td>星海广场 ✅ 跨海大桥 ✅ 银沙滩 ✅ 莲花山 ✅ 渔人码头 ✅ 威尼斯水城 ✅ 达沃斯中心 ✅</td>
+<td>Day 19</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><em>标注</em> 的景点因时间/路线原因安排为外观或弹性时间游览。如某日行程提前完成，可灵活补访。</p>
+</blockquote>
+<h3 id="_41">📌 未能深入但外观经过的景点</h3>
+<ul>
+<li><strong>刘公岛</strong>（威海）：因渡轮时间冲突未能安排，建议下次专程来威海</li>
+<li><strong>中环摩天轮</strong>（香港）：如Day 4时间允许，可在中环码头区域找到</li>
+<li><strong>九州池</strong>（洛阳）：如Day 11-12时间允许可补访</li>
+</ul>
+<hr />
+<h2 id="_42">🍽️ 全程饮食攻略（不辣版）</h2>
+<table>
+<thead>
+<tr>
+<th>城市</th>
+<th>推荐不辣美食</th>
+<th>避雷提醒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深圳</td>
+<td>广式茶点、肠粉、烧腊、海鲜</td>
+<td>无</td>
+</tr>
+<tr>
+<td>香港</td>
+<td>烧腊饭、菠萝油、丝袜奶茶、蛋挞</td>
+<td>部分茶餐厅有辣酱自取</td>
+</tr>
+<tr>
+<td>澳门</td>
+<td>葡式蛋挞、猪扒包、双皮奶</td>
+<td>非洲鸡是辣的！</td>
+</tr>
+<tr>
+<td>广州</td>
+<td>肠粉、云吞面、白切鸡、煲仔饭、老火靓汤</td>
+<td>几乎不辣，天堂！</td>
+</tr>
+<tr>
+<td>长沙</td>
+<td>⚠️ <strong>重点</strong>：糖油粑粑、臭豆腐（原味）、米粉（清汤）、蒜蓉口味虾、肉丝馓子、刮凉粉（不放辣）</td>
+<td>几乎所有菜默认辣！点餐务必反复说"完全不放辣椒"</td>
+</tr>
+<tr>
+<td>洛阳</td>
+<td>洛阳水席（胡椒味非辣）、牛肉汤、浆面条、不翻汤</td>
+<td>水席有胡椒味但不算辣</td>
+</tr>
+<tr>
+<td>南京</td>
+<td>鸭血粉丝汤、盐水鸭、小笼包、桂花糕</td>
+<td>基本不辣</td>
+</tr>
+<tr>
+<td>苏州</td>
+<td>松鼠桂鱼、响油鳝糊、苏式汤面、生煎</td>
+<td>偏甜不辣</td>
+</tr>
+<tr>
+<td>烟台/威海</td>
+<td>海鲜！鲅鱼饺子、海鲜烧烤、清蒸</td>
+<td>要求清蒸/蒜蓉</td>
+</tr>
+<tr>
+<td>大连</td>
+<td>海鲜烧烤、海参、鲍鱼、焖子</td>
+<td>同上</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_43">📝 写在最后</h2>
+<p>这不仅是一次旅行，更是一次<strong>成长课</strong>。</p>
+<ul>
+<li>在<strong>深圳</strong>看到中国科技的速度</li>
+<li>在<strong>香港</strong>感受"一国两制"的独特</li>
+<li>在<strong>澳门</strong>体验中西文化的碰撞</li>
+<li>在<strong>广州</strong>用三个完整日夜触摸两千年商贸传统</li>
+<li>在<strong>长沙</strong>致敬革命先辈的青春，在马王堆惊叹两千年前的文明奇迹</li>
+<li>在<strong>洛阳</strong>对话十三朝古都的文明</li>
+<li>在<strong>老君山</strong>挑战自己的体能极限</li>
+<li>在<strong>南京</strong>铭记不该忘记的历史</li>
+<li>在<strong>苏州</strong>领悟中国人的美学极致</li>
+<li>在<strong>烟台/威海</strong>感受北方海岸的壮阔</li>
+<li>在<strong>大连</strong>拥抱现代都市的浪漫</li>
+</ul>
+<p>两个少年，十九天十二城，一路向南再向北。
+这是属于你们的毕业旅行。
+<strong>出发吧！</strong> 🚀</p>
+<hr />
+<p><em>本规划制作于2026年7月，交通时刻及票价以实际查询为准。建议出发前一周在12306、携程等平台确认所有车次/航班/渡轮信息。</em>
+<em>火车车次参考：Z802（广州→长沙）、T370（长沙→郑州，22:06发→07:27+1到）+郑州东高铁至洛阳龙门（约09:00发→09:40到）、K558（洛阳→南京）；渡轮参考：生生2号（威海→大连21:30发）。</em>
+<em>文档版本：v2.4</em></p></div>
+</div>
+
+<div class="section" id="part-guide">
+    <h2 class="section-title">🔧 第二部分：实操指南</h2>
+    <div class="md-content"><h1 id="19">19天青少年毕业旅行 · 实操指南</h1>
+<blockquote>
+<p><strong>行程时间：</strong> 2026年7月24日 - 8月11日（共19天）<br />
+<strong>路线：</strong> 长春→深圳→香港→澳门→广州→长沙→洛阳→老君山→南京→苏州→烟台→威海→大连→长春<br />
+<strong>出行人员：</strong> 尹成宇、刘家诚（全程）；阚文泽（仅华南段 Day1-8）<br />
+<strong>说明：</strong> 三人均为15岁青少年（学生身份），所有价格均为参考价格，以实际购票时为准</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、火车票/城际交通购票指南</h2>
+<h3 id="1-day-5728">1. 珠海→广州（Day 5，7月28日晚）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>推荐车次</strong></td>
+<td>城际列车 C 系列（珠海站→广州南站），每日超80班</td>
+</tr>
+<tr>
+<td><strong>运行时间</strong></td>
+<td>约 50分钟 - 1小时20分</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>二等座 ¥55-70，一等座 ¥90-125</td>
+</tr>
+<tr>
+<td><strong>建议</strong></td>
+<td>班次密集（几乎每15-30分钟一班），灵活选择晚间班次即可；建议选珠海站出发，车次最多</td>
+</tr>
+</tbody>
+</table>
+<p><strong>购票渠道：</strong> 12306 APP/官网，或到站购票<br />
+<strong>注意：</strong> 暑期为旺季，建议提前3-5天购票</p>
+<hr />
+<h3 id="2-day-8731">2. 广州→长沙（Day 8，7月31日晚）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>推荐车次</strong></td>
+<td><strong>Z236/Z237</strong>（广州东→长沙）19:58发→03:47到，约7小时49分</td>
+</tr>
+<tr>
+<td><strong>备选车次</strong></td>
+<td>Z122/Z123（广州→长沙）22:18发→05:28到，约7小时10分</td>
+</tr>
+<tr>
+<td><strong>备选车次2</strong></td>
+<td>T370（广州白云→长沙）约13:40发→22:00到（白天班次）</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>硬座 ¥98，硬卧 ¥171-176，软卧 ¥275-320</td>
+</tr>
+</tbody>
+</table>
+<p><strong>⚠️ 关于 Z802：</strong> 搜索未找到 Z802 车次。广州→长沙晚间卧铺推荐 <strong>Z236</strong>（19:58发→03:47到）或 <strong>K系列夜间车次</strong>（20:50-23:00区间出发，次日凌晨到达）。<br />
+<strong>购票渠道：</strong> 12306 APP，提前15天开售<br />
+<strong>注意：</strong> 暑期卧铺票紧张，开售后第一时间抢票；15岁学生凭身份证购票</p>
+<hr />
+<h3 id="3-day-10-1182-83">3. 长沙→洛阳（Day 10-11，8月2日晚-8月3日上午）中转方案</h3>
+<p><strong>方案：T370 卧铺到郑州 + 高铁到洛阳龙门</strong></p>
+<h4 id="t370">第一段：长沙 → 郑州（T370 卧铺）</h4>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>车次</strong></td>
+<td><strong>T370</strong>（广州白云始发，经停长沙）</td>
+</tr>
+<tr>
+<td><strong>发车</strong></td>
+<td>长沙站 22:06</td>
+</tr>
+<tr>
+<td><strong>到达</strong></td>
+<td>郑州站 07:27（次日）</td>
+</tr>
+<tr>
+<td><strong>运行时间</strong></td>
+<td>约9小时21分</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>硬卧约 ¥200/人，软卧约 ¥310/人</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_2">第二段：郑州 → 洛阳龙门（高铁）</h4>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>换乘路线</strong></td>
+<td>郑州站 → 地铁1号线 → 郑州东站（约30分钟）</td>
+</tr>
+<tr>
+<td><strong>出发站</strong></td>
+<td>郑州东站</td>
+</tr>
+<tr>
+<td><strong>到达站</strong></td>
+<td>洛阳龙门站</td>
+</tr>
+<tr>
+<td><strong>运行时间</strong></td>
+<td>约30-40分钟</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>二等座约 ¥65-80/人</td>
+</tr>
+<tr>
+<td><strong>推荐班次</strong></td>
+<td>约08:30-09:00发车的班次（预留充足换乘时间）</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_3">完整时间线</h4>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21:00</td>
+<td>到达长沙站候车</td>
+</tr>
+<tr>
+<td>22:06</td>
+<td>T370 长沙站发车</td>
+</tr>
+<tr>
+<td>07:27</td>
+<td>抵达郑州站</td>
+</tr>
+<tr>
+<td>07:30-08:15</td>
+<td>郑州站→郑州东站（地铁1号线约30min，或打车更快）</td>
+</tr>
+<tr>
+<td>08:30-09:00</td>
+<td>郑州东站乘高铁出发</td>
+</tr>
+<tr>
+<td>09:10-09:40</td>
+<td>抵达洛阳龙门站</td>
+</tr>
+</tbody>
+</table>
+<p><strong>购票渠道：</strong> 12306 APP/官网<br />
+<strong>⚠️ 注意：</strong><br />
+- 两段车票需分别购买（T370 + 郑州东→洛阳龙门高铁）
+- 郑州站到郑州东站换乘预留至少45分钟（地铁+安检+候车）
+- 如赶不上早班高铁，下一班约15-20分钟后也有车次，班次密集
+- 暑期卧铺紧张，T370开售第一时间抢票</p>
+<hr />
+<h3 id="4-day-1385">4. 洛阳→南京（Day 13，8月5日晚）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>方案A</strong></td>
+<td><strong>K558</strong>（延安→上海方向）洛阳22:36发→南京08:48+1到，约10小时12分</td>
+</tr>
+<tr>
+<td><strong>方案A票价</strong></td>
+<td>硬座 ¥112，硬卧 ¥194，软卧 ¥301</td>
+</tr>
+<tr>
+<td><strong>方案B</strong></td>
+<td><strong>D94</strong>（西安→上海方向）洛阳19:41发→南京03:21+1到，约7小时40分</td>
+</tr>
+<tr>
+<td><strong>方案B票价</strong></td>
+<td>二等座 ¥140，二等卧 ¥218，一等卧 ¥308</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐选择：</strong>
+- <strong>方案B（D94）更推荐</strong> — 出发时间更早（19:41），到达时间更早（凌晨3:21），运行时间更短（7h40min），二等卧铺 ¥218 性价比最高
+- 方案A（K558）适合不想太早出发的情况，次日早上8:48到南京</p>
+<p><strong>购票渠道：</strong> 12306 APP，暑期热门，建议提前15天抢票</p>
+<hr />
+<h3 id="5-day-1587">5. 南京→苏州（Day 15，8月7日下午）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>推荐方式</strong></td>
+<td>高铁 G 系列（南京南→苏州/苏州北/苏州园区）</td>
+</tr>
+<tr>
+<td><strong>运行时间</strong></td>
+<td>约1小时-1小时40分</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>二等座 ¥100-130，一等座 ¥160-210</td>
+</tr>
+<tr>
+<td><strong>班次</strong></td>
+<td>每日超100班，班次极密</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐车次（下午出发）：</strong>
+- G7263 南京南15:36→苏州16:48（约1h12min）
+- G7374 南京南16:04→苏州17:22（约1h18min）
+- G7591 南京南09:42→苏州11:17（如上午出发）</p>
+<p><strong>购票渠道：</strong> 12306 APP，班次密集可当天购票</p>
+<hr />
+<h3 id="6-day-1688">6. 苏州→烟台（Day 16，8月8日晚）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>推荐车次</strong></td>
+<td><strong>D2924</strong>（苏州→牟平/烟台方向）约14:46发→21:45到牟平，约7小时</td>
+</tr>
+<tr>
+<td><strong>备选</strong></td>
+<td>D2928（苏州→烟台）07:44发→13:56到，约6小时12分（白天班次）</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>二等座 ¥366-370，一等座 ¥584-591</td>
+</tr>
+</tbody>
+</table>
+<p><strong>⚠️ 说明：</strong> 苏州→烟台无夜间动卧直达车次。如选 D2928（07:44发→13:56到）为白天班次，到达后可游览烟台；如选 D2924 需中转至牟平再转车至烟台。<br />
+<strong>建议：</strong> 8月8日白天游览苏州，傍晚乘坐 D2928 或选择中转方案到烟台；或考虑苏州→青岛高铁（约4-5h）再转城际到烟台。</p>
+<hr />
+<h3 id="7-day-1789">7. 烟台→威海（Day 17，8月9日下午）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>推荐车次</strong></td>
+<td>城际动车 D 系列 / 高铁 G 系列（烟台→威海/威海北）</td>
+</tr>
+<tr>
+<td><strong>运行时间</strong></td>
+<td>约1小时-1小时30分</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>二等座 ¥60-90，一等座 ¥98-145</td>
+</tr>
+<tr>
+<td><strong>班次</strong></td>
+<td>每日多班，班次较多</td>
+</tr>
+</tbody>
+</table>
+<p><strong>购票渠道：</strong> 12306 APP，班次较多可灵活选择</p>
+<hr />
+<h3 id="8-day-18810">8. 大连→长春（Day 18，8月10日下午）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>推荐车次</strong></td>
+<td>高铁 G 系列（大连北→长春/长春西）</td>
+</tr>
+<tr>
+<td><strong>运行时间</strong></td>
+<td>约2小时36分 - 4小时</td>
+</tr>
+<tr>
+<td><strong>票价</strong></td>
+<td>二等座 ¥274-347，一等座 ¥437-593，商务座 ¥962-1167</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐车次（下午出发）：</strong>
+- G8017 大连北14:12→长春17:48（约3h36min），二等座 ¥297
+- G767 大连北16:58→长春西20:25（约3h27min），二等座 ¥324
+- G731 大连北19:00→长春西22:06（约3h6min），二等座 ¥324</p>
+<p><strong>购票渠道：</strong> 12306 APP，暑期建议提前购票</p>
+<hr />
+<h3 id="9-day-17892130">9. 威海→大连渡轮（Day 17，8月9日晚21:30）</h3>
+<h4 id="2">生生2号轮（推荐）</h4>
+<table>
+<thead>
+<tr>
+<th>舱位</th>
+<th>票价（元/人）</th>
+<th>设施说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>散座</td>
+<td>¥220</td>
+<td>无固定座位</td>
+</tr>
+<tr>
+<td>五等</td>
+<td>¥245</td>
+<td>8人隔断，上下铺</td>
+</tr>
+<tr>
+<td>四等</td>
+<td>¥255</td>
+<td>40人间，上下铺</td>
+</tr>
+<tr>
+<td><strong>三等C</strong></td>
+<td><strong>¥280</strong></td>
+<td>8人间，上下铺，无窗</td>
+</tr>
+<tr>
+<td><strong>三等B</strong></td>
+<td><strong>¥310</strong></td>
+<td>6人间，洗漱池，无窗</td>
+</tr>
+<tr>
+<td><strong>三等A</strong></td>
+<td><strong>¥330</strong></td>
+<td>6人间，洗漱池，有窗 ✅推荐</td>
+</tr>
+<tr>
+<td>二等B</td>
+<td>¥450</td>
+<td>4人间，电视、卫生间</td>
+</tr>
+<tr>
+<td>二等A</td>
+<td>¥550</td>
+<td>2人间，平铺、沙发、电视、卫生间</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>开航时间：</strong> 21:30（威海港）→ 次日05:00-05:30（大连港），航程约7.5小时</li>
+<li><strong>半价票：</strong> 15岁青少年可享半价（三等A ¥167，三等B ¥157，三等C ¥142）</li>
+<li><strong>购票渠道：</strong> "威海港国际客运"微信公众号，或威海港国际客运中心现场购票</li>
+<li><strong>注意：</strong> 需提前2小时到港办理登船手续；需携带身份证原件</li>
+</ul>
+<h4 id="_4">葫芦岛轮（备选，白天班次）</h4>
+<table>
+<thead>
+<tr>
+<th>舱位</th>
+<th>票价（元/人）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>散座</td>
+<td>¥220</td>
+</tr>
+<tr>
+<td>四等</td>
+<td>¥245</td>
+</tr>
+<tr>
+<td>三等A</td>
+<td>¥300</td>
+</tr>
+<tr>
+<td>三等特</td>
+<td>¥370</td>
+</tr>
+<tr>
+<td>二等B</td>
+<td>¥400</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>开航时间：</strong> 10:00（威海港）→ 17:30（大连港），航程约7.5小时</li>
+<li><strong>注意：</strong> 此船为白天班次，与行程安排（Day 17晚间）不符，建议选生生2号夜航</li>
+</ul>
+<p><strong>🔥 三人推荐：</strong> 三等A（¥330/人，6人间有窗有洗漱池），三人可同住6人间。半价仅¥167/人。</p>
+<hr />
+<h3 id="_5">📋 交通购票时间节点汇总</h3>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>事件</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>7月16日</strong></td>
+<td>可购买7月31日（广州→长沙）火车票</td>
+<td>提前15天</td>
+</tr>
+<tr>
+<td><strong>7月18日</strong></td>
+<td>可购买8月2日（长沙→郑州 T370）火车票</td>
+<td>提前15天，卧铺紧张立即抢</td>
+</tr>
+<tr>
+<td><strong>7月19日</strong></td>
+<td>可购买8月3日（郑州东→洛阳龙门）高铁票</td>
+<td>提前15天，班次密集不太紧张</td>
+</tr>
+<tr>
+<td><strong>7月21日</strong></td>
+<td>可购买8月5日（洛阳→南京）火车票</td>
+<td>提前15天</td>
+</tr>
+<tr>
+<td><strong>7月23日</strong></td>
+<td>可购买8月7日（南京→苏州）火车票</td>
+<td>提前15天</td>
+</tr>
+<tr>
+<td><strong>7月24日</strong></td>
+<td>可购买8月8日（苏州→烟台）火车票</td>
+<td>提前15天</td>
+</tr>
+<tr>
+<td><strong>7月25日</strong></td>
+<td>可购买8月9日（烟台→威海、威海→大连渡轮）票</td>
+<td>渡轮建议提前3-5天</td>
+</tr>
+<tr>
+<td><strong>7月26日</strong></td>
+<td>可购买8月10日（大连→长春）火车票</td>
+<td>提前15天</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_6">二、酒店推荐</h2>
+<h3 id="_7">⚠️ 未成年人入住须知</h3>
+<p>15岁未成年人（无监护人陪同）入住酒店需注意：
+1. <strong>法律要求：</strong> 根据《未成年人保护法》第57条，酒店需询问监护人联系方式及入住人员身份关系
+2. <strong>入住材料：</strong> 需准备 <strong>家长书面同意书</strong>（含酒店名称、入住时间、同住人员信息、家长签字及联系方式）+ <strong>家长身份证复印件</strong> + <strong>本人身份证/户口本原件</strong>
+3. <strong>建议操作：</strong>
+   - 提前致电酒店确认是否接受未成年人凭授权书入住
+   - 入住时主动出示家长同意书和证件
+   - 连锁品牌酒店（如家、汉庭、7天等）通常有标准化流程，更容易配合</p>
+<hr />
+<h3 id="1-day-1-4724-274">1. 深圳福田区（Day 1-4，7月24日-27日，共4晚）</h3>
+<p><strong>要求：</strong> 靠近地铁1号线/4号线，3人住1间（家庭房/三人间），300-400元/间/晚</p>
+<table>
+<thead>
+<tr>
+<th>酒店</th>
+<th>参考价格</th>
+<th>推荐理由</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>如家商旅酒店（福田口岸福保地铁站店）</strong></td>
+<td>¥280-380/晚</td>
+<td>9.3分好评，近地铁站，交通四通八达</td>
+<td>需提前电话确认三人间房型</td>
+</tr>
+<tr>
+<td><strong>汉庭酒店（福田华强北地铁站店）</strong></td>
+<td>¥300-400/晚</td>
+<td>华住3.5版本，智能设施，近1号线华强路站</td>
+<td>家庭房数量有限，建议早订</td>
+</tr>
+<tr>
+<td><strong>7天优品（深圳福田皇岗口岸店）</strong></td>
+<td>¥200-300/晚</td>
+<td>极致性价比，近地铁</td>
+<td>房间较小，可考虑选家庭房</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐方案：</strong> 如家商旅 或 汉庭3.5版，暑期深圳房价偏高，建议通过华住会/首旅如家APP预订享会员折扣。</p>
+<hr />
+<h3 id="2-day-5-7728-303">2. 广州越秀区/天河区（Day 5-7，7月28日-30日，共3晚）</h3>
+<p><strong>要求：</strong> 靠近地铁沿线，3人住1间，300-400元/间/晚</p>
+<table>
+<thead>
+<tr>
+<th>酒店</th>
+<th>参考价格</th>
+<th>推荐理由</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>如家酒店·neo（广州北京路步行街店）</strong></td>
+<td>¥250-350/晚</td>
+<td>越秀区核心位置，近地铁1/2号线公园前站</td>
+<td>暑期可能涨价至400+</td>
+</tr>
+<tr>
+<td><strong>汉庭酒店（广州体育西路地铁站店）</strong></td>
+<td>¥280-380/晚</td>
+<td>天河区CBD，地铁1/3号线体育西路站</td>
+<td>家庭房需提前预订</td>
+</tr>
+<tr>
+<td><strong>7天优品（广州珠江新城店）</strong></td>
+<td>¥200-300/晚</td>
+<td>天河区，性价比高</td>
+<td>位置便利但房间偏小</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐方案：</strong> 如家neo北京路店（越秀区），方便游玩陈家祠、南越王博物馆等景点</p>
+<hr />
+<h3 id="3-day-11-1383-53">3. 洛阳老城区（Day 11-13，8月3日-5日，共3晚）</h3>
+<p><strong>要求：</strong> 靠近洛邑古城/丽景门区域，3人住1间，300-400元/间/晚</p>
+<table>
+<thead>
+<tr>
+<th>酒店</th>
+<th>参考价格</th>
+<th>推荐理由</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>如家酒店·neo（洛阳老城十字街店）</strong></td>
+<td>¥180-280/晚</td>
+<td>紧邻洛邑古城、丽景门、老城十字街夜市</td>
+<td>暑期价格可能上浮</td>
+</tr>
+<tr>
+<td><strong>汉庭酒店（洛阳老城店）</strong></td>
+<td>¥200-300/晚</td>
+<td>3.5版本，近丽景门</td>
+<td>洛阳非一线城市，性价比高</td>
+</tr>
+<tr>
+<td><strong>7天酒店（洛阳老城丽景门店）</strong></td>
+<td>¥130-200/晚</td>
+<td>极致性价比，位置好</td>
+<td>房间较基础</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐方案：</strong> 汉庭或如家老城店，洛阳物价较低，300-400预算可住较好的酒店</p>
+<hr />
+<h3 id="4-day-14861">4. 南京玄武区/鼓楼区（Day 14，8月6日，共1晚）</h3>
+<p><strong>要求：</strong> 靠近地铁1号线/2号线，2人住1间（阚文泽已离队），300-400元/间/晚</p>
+<table>
+<thead>
+<tr>
+<th>酒店</th>
+<th>参考价格</th>
+<th>推荐理由</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>如家酒店（南京博物院解放路店）</strong></td>
+<td>¥250-350/晚</td>
+<td>4.6分，近地铁2号线，靠近中山陵</td>
+<td>有机器人服务</td>
+</tr>
+<tr>
+<td><strong>汉庭酒店（南京玄武湖店）</strong></td>
+<td>¥280-380/晚</td>
+<td>近地铁1号线玄武门站</td>
+<td>3.5版体验好</td>
+</tr>
+<tr>
+<td><strong>季朵酒店（南京火车站红山动物园店）</strong></td>
+<td>¥200-300/晚</td>
+<td>4.2分，近地铁站</td>
+<td>有亲子主题房</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐方案：</strong> 如家博物院店或汉庭玄武湖店，方便次日游览中山陵、南京博物院</p>
+<hr />
+<h3 id="5-day-15-1687-81">5. 苏州（Day 15-16，8月7日-8日，共1晚）</h3>
+<p><strong>要求：</strong> 靠近拙政园/苏州博物馆区域，2人住1间，300-400元/间/晚</p>
+<table>
+<thead>
+<tr>
+<th>酒店</th>
+<th>参考价格</th>
+<th>推荐理由</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>如家酒店·neo（苏州拙政园狮子林店）</strong></td>
+<td>¥386-630/晚</td>
+<td>步行5分钟到拙政园，4.8分</td>
+<td>家庭房约¥615起，双床房¥386起</td>
+</tr>
+<tr>
+<td><strong>汉庭优佳酒店（苏州观前街乐桥地铁站店）</strong></td>
+<td>¥280-400/晚</td>
+<td>4.8分，近地铁，有家庭房</td>
+<td>含免费停车场</td>
+</tr>
+<tr>
+<td><strong>星辰酒店（苏州拙政园平江路店）</strong></td>
+<td>¥250-350/晚</td>
+<td>4.7分，步行1.1km到拙政园</td>
+<td>有家庭房</td>
+</tr>
+</tbody>
+</table>
+<p><strong>推荐方案：</strong> 汉庭优佳观前街店（性价比最佳），或如家拙政园店双床房（位置最优）</p>
+<hr />
+<h2 id="_8">三、景点预约指南</h2>
+<h3 id="1">1. 广东省博物馆（广州）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（不免票，需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"广东省博物馆"微信公众号</strong> → 菜单栏"观众服务"→"粤博票务"</td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>每日22:00，放出发之日起7天内门票</td>
+</tr>
+<tr>
+<td><strong>预约规则</strong></td>
+<td>每账号14天内可预约1个订单，每订单最多5人</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>周二至周日 9:00-17:00（16:00停止入场），周一闭馆</td>
+</tr>
+<tr>
+<td><strong>入馆方式</strong></td>
+<td>预约时段内持身份证自助核验入馆</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>暑期票源紧张，建议放票当天22:00准时抢票；没约到可购买特展票免预约入馆</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="2_1">2. 黄埔军校旧址纪念馆（广州）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"黄埔军校旧址纪念馆"微信公众号</strong> → 菜单栏"预约参观"</td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>提前7天内（含参观当天）可预约</td>
+</tr>
+<tr>
+<td><strong>暑期开放时间</strong></td>
+<td>校本部 09:00-18:00（17:30停止入场），7月11日-8月31日延时开放</td>
+</tr>
+<tr>
+<td><strong>正常开放时间</strong></td>
+<td>周二至周日 09:00-17:00（16:30停止入场），周一闭馆</td>
+</tr>
+<tr>
+<td><strong>入馆方式</strong></td>
+<td>凭预约二维码或身份证原件入馆</td>
+</tr>
+<tr>
+<td><strong>交通</strong></td>
+<td>地铁5号线→鱼珠站A口→鱼珠码头乘轮渡（¥2）→长洲岛码头→步行至军校；或地铁7号线长洲站E口</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>周一闭馆！暑期延时开放到18:00，建议上午前往，游览时间约2-3小时</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="3">3. 中山陵（南京）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"南京钟山风景区"微信公众号</strong> / <strong>钟山风景名胜区小程序</strong> / <strong>中山陵园票务中心微信订阅号</strong></td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>最早提前7天，每日16:00投放预约名额</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>8:00-17:00，墓室周二至周五开放（法定节假日除外）</td>
+</tr>
+<tr>
+<td><strong>入馆方式</strong></td>
+<td>预约成功后刷身份证入馆</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>暑期为旺季，务必提前预约；墓室周一不开放，安排行程时注意</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="4">4. 侵华日军南京大屠杀遇难同胞纪念馆（南京）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"侵华日军南京大屠杀遇难同胞纪念馆"微信公众号</strong> → 首页"预约"</td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>每日8:00，提前连续7天放票（参观当天不放票）</td>
+</tr>
+<tr>
+<td><strong>预约时段</strong></td>
+<td>上午 8:30-12:30（可延迟至13:00入馆）；下午 12:30-16:30（可提前至12:00入馆）</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>8:30-17:30（16:30停止入馆），周一闭馆</td>
+</tr>
+<tr>
+<td><strong>⚠️重要</strong></td>
+<td>15岁属于"普通预约"人群，有名额限制需抢票</td>
+</tr>
+<tr>
+<td><strong>取消规则</strong></td>
+<td>每人每天取消不超1次，每月不超4次；爽约3次限制预约90天</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>暑期极难预约，建议放票日早8:00准时抢；三个展区需分开预约</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="5">5. 南京博物院（南京）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"南京博物院"微信公众号</strong> 或 <strong>南京博物院官网</strong></td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>提前7天预约</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>周二至周日 9:00-17:00（16:00停止入馆），周一闭馆</td>
+</tr>
+<tr>
+<td><strong>入馆方式</strong></td>
+<td>预约成功后持身份证入馆</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="6">6. 苏州博物馆（苏州）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"苏州博物馆"微信公众号</strong> / 小程序</td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>提前7天，每日8:00放票</td>
+</tr>
+<tr>
+<td><strong>预约规则</strong></td>
+<td>1人1证，1账号最多约6人</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>周二至周日 9:00-17:00（16:00停止入馆），周一闭馆</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>暑期票源非常紧张，务必8:00准时抢票；拙政园就在旁边，可安排同一天</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="7">7. 龙门石窟（洛阳）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>全价 ¥90</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"龙门石窟"微信公众号</strong> → "一站购票"</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>8:00-20:00（19:30停止售票，20:00停止入园）（夏季）</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>实名制购票，凭身份证验证入园；无现金景区，全程扫码支付</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="8">8. 洛阳博物馆（洛阳）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"洛阳博物馆"微信公众号</strong></td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>提前3-7天</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>周二至周日 9:00-17:00（16:30停止入馆），周一闭馆</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="9">9. 隋唐大运河博物馆（洛阳）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"洛阳隋唐大运河文化博物馆"微信公众号</strong></td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>周二至周日 9:00-17:00（16:30停止入馆），周一闭馆</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>建议提前在公众号确认开放状态</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="10">10. 橘子洲（长沙）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>门票</strong></td>
+<td>免费（需预约）</td>
+</tr>
+<tr>
+<td><strong>预约渠道</strong></td>
+<td><strong>"岳麓山 橘子洲旅游区"微信公众号</strong> → 菜单栏"景点预约"</td>
+</tr>
+<tr>
+<td><strong>放票时间</strong></td>
+<td>提前3天</td>
+</tr>
+<tr>
+<td><strong>开放时间</strong></td>
+<td>07:00-22:00</td>
+</tr>
+<tr>
+<td><strong>预约规则</strong></td>
+<td>分时段预约，每人最多约4人</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>严格"预约再入园"政策，未预约无法入园；观光车可在"龙骧橘子洲"小程序购票</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="11">11. 岳麓山/岳麓书院（长沙）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>岳麓山景区</strong></td>
+<td>免费，需预约（同上公众号，提前3天）</td>
+</tr>
+<tr>
+<td><strong>岳麓书院</strong></td>
+<td>收费景点，全价 ¥40（详见第四部分）</td>
+</tr>
+<tr>
+<td><strong>岳麓山开放时间</strong></td>
+<td>06:00-22:00</td>
+</tr>
+<tr>
+<td><strong>⚠️注意</strong></td>
+<td>岳麓山景区和橘子洲需分开预约</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_9">📋 预约日历关键提醒</h3>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>需提前预约的景点</th>
+<th>放票/预约时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>7月21日前</strong></td>
+<td>广东省博物馆（7月28日-30日参观）</td>
+<td>每日22:00抢票</td>
+</tr>
+<tr>
+<td><strong>7月22日-28日</strong></td>
+<td><strong>黄埔军校旧址纪念馆（7月29日参观）</strong></td>
+<td>提前7天内预约，"黄埔军校旧址纪念馆"公众号</td>
+</tr>
+<tr>
+<td><strong>8月1日前</strong></td>
+<td>橘子洲、岳麓山（8月1日-2日参观）</td>
+<td>提前3天</td>
+</tr>
+<tr>
+<td><strong>8月1日前</strong></td>
+<td>中山陵（8月6日参观）</td>
+<td>提前7天，每日16:00</td>
+</tr>
+<tr>
+<td><strong>8月1日前</strong></td>
+<td>南京大屠杀纪念馆（8月6日参观）</td>
+<td>提前7天，每日8:00</td>
+</tr>
+<tr>
+<td><strong>8月1日前</strong></td>
+<td>南京博物院（8月6日参观）</td>
+<td>提前7天</td>
+</tr>
+<tr>
+<td><strong>8月2日</strong></td>
+<td>苏州博物馆（8月7-8日参观）</td>
+<td>提前7天，每日8:00</td>
+</tr>
+<tr>
+<td><strong>8月1日前</strong></td>
+<td>龙门石窟、洛阳博物馆、隋唐大运河博物馆（8月3-5日参观）</td>
+<td>提前3-7天</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_10">四、景点购票与优惠政策</h2>
+<h3 id="15">15岁青少年优惠政策总览</h3>
+<blockquote>
+<p><strong>核心政策：</strong> 15岁属于"13-17周岁未成年人"，享受以下优惠：
+- <strong>门票：</strong> 多数景点享受 <strong>半价优惠</strong>（凭身份证或户口本原件）
+- <strong>交通：</strong> 火车票全价（无儿童优惠），渡轮享半价
+- <strong>证件：</strong> 携带本人身份证原件 + 学生证（如有）</p>
+</blockquote>
+<hr />
+<h3 id="_11">广州景点</h3>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>全价</th>
+<th>15岁学生价</th>
+<th>优惠政策</th>
+<th>购票方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>黄埔军校旧址纪念馆</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>"黄埔军校旧址纪念馆"微信公众号预约</td>
+</tr>
+<tr>
+<td><strong>陈家祠</strong></td>
+<td>¥10</td>
+<td><strong>¥5</strong></td>
+<td>学生半价</td>
+<td>现场/微信公众号"广东民间工艺馆"</td>
+</tr>
+<tr>
+<td><strong>南越王博物院（王墓展区）</strong></td>
+<td>¥10</td>
+<td><strong>¥5</strong></td>
+<td>学生半价</td>
+<td>现场/公众号"南越王博物院"</td>
+</tr>
+<tr>
+<td><strong>中山纪念堂</strong></td>
+<td>¥10</td>
+<td><strong>¥5</strong></td>
+<td>学生半价</td>
+<td>现场购票</td>
+</tr>
+<tr>
+<td><strong>珠江夜游</strong></td>
+<td>¥80</td>
+<td><strong>¥40</strong>（参考）</td>
+<td>部分船公司学生半价</td>
+<td>线上平台/码头现场</td>
+</tr>
+<tr>
+<td><strong>广州塔</strong></td>
+<td>¥150</td>
+<td><strong>¥75</strong>（参考）</td>
+<td>学生半价（凭学生证）</td>
+<td>"广州塔"微信公众号/官网</td>
+</tr>
+<tr>
+<td><strong>六榕寺</strong></td>
+<td>¥5</td>
+<td><strong>¥5</strong></td>
+<td>一般无优惠</td>
+<td>现场购票</td>
+</tr>
+<tr>
+<td><strong>广东省博物馆</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_12">长沙景点</h3>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>全价</th>
+<th>15岁学生价</th>
+<th>优惠政策</th>
+<th>购票方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>橘子洲</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+<tr>
+<td><strong>岳麓山景区</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+<tr>
+<td><strong>岳麓书院</strong></td>
+<td>¥40</td>
+<td><strong>¥20</strong></td>
+<td>学生半价</td>
+<td>现场/微信公众号"岳麓山 橘子洲旅游区"</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_13">洛阳/老君山景点</h3>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>全价</th>
+<th>15岁学生价</th>
+<th>优惠政策</th>
+<th>购票方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>龙门石窟</strong></td>
+<td>¥90</td>
+<td><strong>¥45</strong></td>
+<td>13-17周岁半价（凭身份证/户口本）</td>
+<td>"龙门石窟"微信公众号/现场</td>
+</tr>
+<tr>
+<td><strong>关林庙</strong></td>
+<td>¥40</td>
+<td><strong>¥20</strong></td>
+<td>学生半价</td>
+<td>现场/线上购票</td>
+</tr>
+<tr>
+<td><strong>白马寺</strong></td>
+<td>¥35</td>
+<td><strong>¥17.5</strong></td>
+<td>学生半价</td>
+<td>现场购票</td>
+</tr>
+<tr>
+<td><strong>老君山门票</strong></td>
+<td>¥100</td>
+<td><strong>¥50</strong></td>
+<td>学生半价（凭学生证+身份证）</td>
+<td>"老君山"微信公众号/现场</td>
+</tr>
+<tr>
+<td><strong>老君山索道（一级）</strong></td>
+<td>¥130</td>
+<td><strong>¥130</strong></td>
+<td>索道一般无学生优惠</td>
+<td>现场/线上</td>
+</tr>
+<tr>
+<td><strong>老君山索道（二级）</strong></td>
+<td>¥80</td>
+<td><strong>¥80</strong></td>
+<td>索道一般无学生优惠</td>
+<td>现场/线上</td>
+</tr>
+<tr>
+<td><strong>老君山全套（门票+双索道）</strong></td>
+<td>约¥310</td>
+<td><strong>约¥260</strong></td>
+<td>门票半价，索道全价</td>
+<td>建议线上购买套票</td>
+</tr>
+<tr>
+<td><strong>洛阳博物馆</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+<tr>
+<td><strong>隋唐大运河博物馆</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+</tbody>
+</table>
+<p><strong>💡 省钱提示：</strong> 2025年洛阳曾推出"99元一票游洛阳"联票（含龙门石窟+龙潭大峡谷+应天门+明堂天堂等），建议出发前搜索是否有类似优惠活动。</p>
+<hr />
+<h3 id="_14">南京景点</h3>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>全价</th>
+<th>15岁学生价</th>
+<th>优惠政策</th>
+<th>购票方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>鸡鸣寺</strong></td>
+<td>¥10</td>
+<td><strong>¥5</strong></td>
+<td>学生半价</td>
+<td>现场购票</td>
+</tr>
+<tr>
+<td><strong>南京城墙（台城段）</strong></td>
+<td>¥30</td>
+<td><strong>¥15</strong></td>
+<td>学生半价</td>
+<td>现场/微信公众号</td>
+</tr>
+<tr>
+<td><strong>中山陵</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+<tr>
+<td><strong>南京大屠杀纪念馆</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+<tr>
+<td><strong>南京博物院</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_15">苏州景点</h3>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>全价</th>
+<th>15岁学生价</th>
+<th>优惠政策</th>
+<th>购票方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>拙政园</strong></td>
+<td>旺季¥80</td>
+<td><strong>¥40</strong></td>
+<td>学生半价</td>
+<td>"苏州园林"微信公众号/现场</td>
+</tr>
+<tr>
+<td><strong>留园</strong></td>
+<td>旺季¥45</td>
+<td><strong>¥22.5</strong></td>
+<td>学生半价</td>
+<td>"苏州园林"微信公众号/现场</td>
+</tr>
+<tr>
+<td><strong>虎丘</strong></td>
+<td>旺季¥70</td>
+<td><strong>¥35</strong></td>
+<td>学生半价</td>
+<td>"苏州园林"微信公众号/现场</td>
+</tr>
+<tr>
+<td><strong>寒山寺</strong></td>
+<td>¥20</td>
+<td><strong>¥10</strong></td>
+<td>学生半价</td>
+<td>现场购票</td>
+</tr>
+<tr>
+<td><strong>苏州博物馆</strong></td>
+<td>免费</td>
+<td>免费</td>
+<td>需预约</td>
+<td>微信公众号预约</td>
+</tr>
+</tbody>
+</table>
+<p><strong>💡 苏州园林联票：</strong> 拙政园+留园+虎丘+网师园等可能有联票优惠，建议现场咨询或搜索"苏州园林旅游"公众号查看。</p>
+<hr />
+<h3 id="_16">烟台/威海景点</h3>
+<table>
+<thead>
+<tr>
+<th>景点</th>
+<th>全价</th>
+<th>15岁学生价</th>
+<th>优惠政策</th>
+<th>购票方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>烟台山</strong></td>
+<td>¥50</td>
+<td><strong>¥25</strong></td>
+<td>学生半价</td>
+<td>现场/线上购票</td>
+</tr>
+<tr>
+<td><strong>威海→大连渡轮（生生2号）</strong></td>
+<td>三等A ¥330</td>
+<td><strong>¥167</strong>（半价）</td>
+<td>15岁享半价</td>
+<td>"威海港国际客运"公众号</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_17">📋 门票费用预估汇总（每人）</h3>
+<table>
+<thead>
+<tr>
+<th>城市</th>
+<th>景点门票合计（全价）</th>
+<th>15岁学生价合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>广州</td>
+<td>¥265</td>
+<td>≈¥135</td>
+</tr>
+<tr>
+<td>长沙</td>
+<td>¥40</td>
+<td>≈¥20</td>
+</tr>
+<tr>
+<td>洛阳/老君山</td>
+<td>¥405</td>
+<td>≈¥355</td>
+</tr>
+<tr>
+<td>南京</td>
+<td>¥40</td>
+<td>≈¥20</td>
+</tr>
+<tr>
+<td>苏州</td>
+<td>¥215</td>
+<td>≈¥107.5</td>
+</tr>
+<tr>
+<td>烟台</td>
+<td>¥50</td>
+<td>≈¥25</td>
+</tr>
+<tr>
+<td>渡轮</td>
+<td>¥330</td>
+<td>≈¥167</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td><strong>≈¥1,345</strong></td>
+<td><strong>≈¥830</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>免费景点（广东省博物馆、橘子洲、岳麓山、中山陵、纪念馆、南京博物院、洛阳博物馆、隋唐大运河博物馆、苏州博物馆）未计入。<br />
+15岁学生相比全价可节省约 <strong>¥515/人</strong>。</p>
+</blockquote>
+<hr />
+<h2 id="_18">五、重要提醒汇总</h2>
+<h3 id="_19">🔑 必带证件清单</h3>
+<table>
+<thead>
+<tr>
+<th>证件</th>
+<th>用途</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>身份证原件</td>
+<td>火车票、酒店入住、景点购票、渡轮</td>
+<td><strong>最重要！</strong></td>
+</tr>
+<tr>
+<td>户口本原件（备用）</td>
+<td>部分景点半价核验</td>
+<td>15岁无身份证时必备</td>
+</tr>
+<tr>
+<td>学生证（如有）</td>
+<td>景点学生优惠</td>
+<td>部分景点需查验</td>
+</tr>
+<tr>
+<td>家长同意书（手写签名）</td>
+<td>酒店入住</td>
+<td>每城市准备多份</td>
+</tr>
+<tr>
+<td>家长身份证复印件</td>
+<td>酒店入住</td>
+<td>与同意书配套使用</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_20">📝 家长同意书模板</h3>
+<pre><code>家长同意书
+
+本人 ______（身份证号：________________），系 ______（未成年人姓名）
+的法定监护人（父亲/母亲）。
+
+本人同意 ______ 于 ____年__月__日 至 ____年__月__日 入住以下酒店：
+酒店名称：______________________
+酒店地址：______________________
+同住人员：______________________
+
+本人已知晓上述住宿安排，同意该未成年人入住。如有紧急情况，
+请联系本人。
+
+监护人联系电话：________________
+监护人身份证号：________________
+
+监护人签名：________
+日期：____年__月__日
+</code></pre>
+<h3 id="_21">📱 必关注微信公众号清单</h3>
+<table>
+<thead>
+<tr>
+<th>公众号</th>
+<th>用途</th>
+<th>重要提醒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铁路12306</td>
+<td>火车票购买</td>
+<td>提前15天开售</td>
+</tr>
+<tr>
+<td>黄埔军校旧址纪念馆</td>
+<td>预约参观</td>
+<td>提前7天内预约，周一闭馆</td>
+</tr>
+<tr>
+<td>广东省博物馆</td>
+<td>预约参观</td>
+<td>每日22:00放票</td>
+</tr>
+<tr>
+<td>南京钟山风景区</td>
+<td>预约中山陵</td>
+<td>每日16:00放票</td>
+</tr>
+<tr>
+<td>侵华日军南京大屠杀遇难同胞纪念馆</td>
+<td>预约参观</td>
+<td>每日8:00放票，极难抢</td>
+</tr>
+<tr>
+<td>南京博物院</td>
+<td>预约参观</td>
+<td>提前7天</td>
+</tr>
+<tr>
+<td>苏州博物馆</td>
+<td>预约参观</td>
+<td>提前7天，每日8:00</td>
+</tr>
+<tr>
+<td>岳麓山 橘子洲旅游区</td>
+<td>预约景区</td>
+<td>提前3天</td>
+</tr>
+<tr>
+<td>龙门石窟</td>
+<td>购票</td>
+<td>实名制</td>
+</tr>
+<tr>
+<td>洛阳博物馆</td>
+<td>预约参观</td>
+<td>提前3-7天</td>
+</tr>
+<tr>
+<td>苏州园林</td>
+<td>购票</td>
+<td>拙政园/留园/虎丘</td>
+</tr>
+<tr>
+<td>威海港国际客运</td>
+<td>渡轮购票</td>
+<td>提前2小时到港</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_22">⏰ 每日关键时间节点</h3>
+<table>
+<thead>
+<tr>
+<th>时间节点</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>每日8:00</strong></td>
+<td>南京纪念馆放票 / 苏州博物馆放票</td>
+</tr>
+<tr>
+<td><strong>每日16:00</strong></td>
+<td>中山陵放票</td>
+</tr>
+<tr>
+<td><strong>每日22:00</strong></td>
+<td>广东省博物馆放票</td>
+</tr>
+<tr>
+<td><strong>火车出发前15天</strong></td>
+<td>12306开始售票</td>
+</tr>
+<tr>
+<td><strong>渡轮出发前2小时</strong></td>
+<td>到达威海港办理登船</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_23">⚠️ 暑期特别提醒</h3>
+<ol>
+<li><strong>火车票：</strong> 暑期为出行高峰，卧铺票极其紧张，务必开售第一时间抢票，抢不到立即候补</li>
+<li><strong>景点预约：</strong> 热门博物馆（纪念馆、苏博、粤博）暑期一票难求，定好闹钟抢票</li>
+<li><strong>酒店：</strong> 暑期深圳、广州、南京、苏州酒店价格上浮，建议提前2-3周预订</li>
+<li><strong>天气：</strong> 7-8月华南酷热（35°C+），洛阳/南京也较热，注意防暑降温</li>
+<li><strong>老君山：</strong> 山顶温度较低，建议带一件薄外套；索道排队可能很长，建议早到</li>
+<li><strong>渡轮：</strong> 海上夜间较凉，带件外套；手机信号在渤海中部可能中断</li>
+<li><strong>饮食：</strong> 15岁青少年注意饮食卫生，备好肠胃药</li>
+</ol>
+<h3 id="_24">💰 预算参考（每人）</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>预估费用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>火车票（全程城际交通，含T370卧铺+郑州转高铁）</td>
+<td>约 ¥1,785</td>
+</tr>
+<tr>
+<td>渡轮（三等A半价）</td>
+<td>约 ¥167</td>
+</tr>
+<tr>
+<td>酒店（14晚，按人均分摊）</td>
+<td>约 ¥2,500-3,500</td>
+</tr>
+<tr>
+<td>门票（学生价）</td>
+<td>约 ¥830</td>
+</tr>
+<tr>
+<td>餐饮（19天）</td>
+<td>约 ¥1,500-2,500</td>
+</tr>
+<tr>
+<td>市内交通+杂费</td>
+<td>约 ¥500-800</td>
+</tr>
+<tr>
+<td><strong>合计（不含机票）</strong></td>
+<td><strong>约 ¥8,040/人</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>📌 <strong>本文档所有价格信息均为参考价格，以实际购票/入住时为准。</strong><br />
+📌 <strong>火车票请以12306官方信息为准，车次时刻可能有调整。</strong><br />
+📌 <strong>景点预约政策可能更新，出行前请再次确认各景点官方公众号最新公告。</strong><br />
+📌 <strong>未成年人入住政策各酒店不同，务必提前致电确认。</strong></p>
+</blockquote>
+<hr />
+<p><em>文档更新时间：2026年7月19日（v2.4 长沙→洛阳改为T370+高铁中转方案） | 祝旅途愉快！🎒✈️</em></p></div>
+</div>
+
+<div class="section" id="part-ticket">
+    <h2 class="section-title">🎫 第三部分：购票时间计划</h2>
+    <div class="md-content"><h1 id="19">🎫 19天青少年毕业旅行 · 购票时间计划（修正版）</h1>
+<blockquote>
+<p><strong>制定日期：</strong> 2026年7月19日（周日）<br />
+<strong>行程日期：</strong> 2026年7月24日 - 8月11日<br />
+<strong>说明：</strong> 火车票提前15天开售（乘车日期 - 15天 = 开售日期）</p>
+</blockquote>
+<hr />
+<h2 id="719">⚠️ 当前紧急状态（7月19日）</h2>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>事项</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🔴 <strong>已过开售</strong></td>
+<td>7月31日 广州→长沙卧铺（7月16日开售）</td>
+<td>立即上12306查余票/提交候补</td>
+</tr>
+<tr>
+<td>🔴 <strong>已过开售</strong></td>
+<td>8月2日 T370 长沙→郑州卧铺（7月18日开售）</td>
+<td>立即上12306查余票/提交候补</td>
+</tr>
+<tr>
+<td>🟢 <strong>今天开售</strong></td>
+<td>8月3日 郑州东→洛阳龙门高铁</td>
+<td>今天立即购买</td>
+</tr>
+<tr>
+<td>🟡 <strong>需立即购买</strong></td>
+<td>往返机票（长春⇄深圳/大连）</td>
+<td>暑期票源紧张，今天买</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_1">📋 所有车票完整清单</h2>
+<h3 id="_2">一、火车票/高铁票</h3>
+<table>
+<thead>
+<tr>
+<th>序号</th>
+<th>乘车日期</th>
+<th>Day</th>
+<th>车次</th>
+<th>区间</th>
+<th>发车→到达</th>
+<th>票价参考</th>
+<th>开售日期</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>7月31日</strong></td>
+<td>Day 8</td>
+<td>Z236等</td>
+<td>广州→长沙</td>
+<td>19:58→03:47+1</td>
+<td>硬卧¥171/人</td>
+<td><strong>7月16日</strong></td>
+<td>❌ 已过</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>8月2日</strong></td>
+<td>Day 10</td>
+<td><strong>T370</strong></td>
+<td>长沙→郑州</td>
+<td>22:06→07:27+1</td>
+<td>硬卧¥200/人</td>
+<td><strong>7月18日</strong></td>
+<td>❌ 已过</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>8月3日</strong></td>
+<td>Day 11</td>
+<td>高铁</td>
+<td>郑州东→洛阳龙门</td>
+<td>约08:30-09:00</td>
+<td>二等座¥65-80/人</td>
+<td><strong>7月19日</strong></td>
+<td>✅ <strong>今天</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>8月6日</strong></td>
+<td>Day 14</td>
+<td><strong>K558</strong></td>
+<td>洛阳→南京</td>
+<td>22:36→08:48+1</td>
+<td>硬卧¥194/人</td>
+<td><strong>7月22日</strong></td>
+<td>🔜 3天后</td>
+</tr>
+<tr>
+<td>4'</td>
+<td><strong>8月6日</strong></td>
+<td>Day 14</td>
+<td><strong>D94</strong></td>
+<td>洛阳→南京</td>
+<td>19:41→03:21+1</td>
+<td>二等卧¥218/人</td>
+<td><strong>7月22日</strong></td>
+<td>🔜 3天后</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>8月7日</strong></td>
+<td>Day 16</td>
+<td>G系列</td>
+<td>南京→苏州</td>
+<td>下午出发</td>
+<td>二等座¥100-130/人</td>
+<td><strong>7月23日</strong></td>
+<td>🔜 4天后</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>8月8日</strong></td>
+<td>Day 17</td>
+<td><strong>D182</strong></td>
+<td>苏州→青岛西</td>
+<td>22:32→08:17+1</td>
+<td>二等卧¥368/人</td>
+<td><strong>7月24日</strong></td>
+<td>🔜 5天后</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>8月9日</strong></td>
+<td>Day 18</td>
+<td>高铁</td>
+<td>青岛→烟台</td>
+<td>上午</td>
+<td>¥60-100/人</td>
+<td><strong>7月25日</strong></td>
+<td>🔜 6天后</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>8月9日</strong></td>
+<td>Day 18</td>
+<td>D/G城际</td>
+<td>烟台→威海</td>
+<td>约14:00</td>
+<td>二等座¥60-90/人</td>
+<td><strong>7月25日</strong></td>
+<td>🔜 6天后</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>8月11日</strong></td>
+<td>Day 19</td>
+<td>G系列</td>
+<td>大连→长春</td>
+<td>下午出发</td>
+<td>二等座¥280-324/人</td>
+<td><strong>7月27日</strong></td>
+<td>🔜 8天后</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_3">二、渡轮船票</h3>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>Day</th>
+<th>船次</th>
+<th>区间</th>
+<th>舱位推荐</th>
+<th>票价</th>
+<th>购票渠道</th>
+<th>建议购票时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>8月10日晚</strong></td>
+<td>Day 18</td>
+<td>生生2号</td>
+<td>威海→大连</td>
+<td>三等A（6人间有窗）</td>
+<td>¥330/人（学生半价¥167）</td>
+<td>"威海港国际客运"公众号</td>
+<td><strong>7月31日-8月3日</strong>（提前7-10天）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="_4">三、机票（需立即购买）</h3>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>航线</th>
+<th>参考票价</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7月23日</td>
+<td>长春→深圳</td>
+<td>¥600-1,200/人</td>
+<td>🔴 仅剩4天，立即购</td>
+</tr>
+<tr>
+<td>8月11日</td>
+<td>大连→长春</td>
+<td>¥600-1,200/人</td>
+<td>🔴 仅剩23天，暑期紧张</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_5">🔴 已过开售的票如何处理</h2>
+<h3 id="1-731">1. 7月31日 广州→长沙卧铺</h3>
+<p><strong>现状：</strong> 7月16日已开售，现已过3天</p>
+<p><strong>立即操作：</strong>
+1. 打开12306 APP → 查询7月31日广州→长沙
+2. 查看是否还有余票（可能没卖完）
+3. 如果有票 → 立即购买
+4. 如果无票 → 立即提交<strong>候补订单</strong>
+   - 选择多个车次（Z236、Z122、K系列等）
+   - 选择多个席别（硬卧、软卧）
+   - 候补成功率约60-70%</p>
+<p><strong>备选方案：</strong>
+- 如候补失败，可考虑7月31日白天高铁到长沙（约3小时），当晚再坐卧铺或第二天早班</p>
+<hr />
+<h3 id="2-82-t370">2. 8月2日 T370 长沙→郑州卧铺</h3>
+<p><strong>现状：</strong> 7月18日已开售，现已过1天</p>
+<p><strong>立即操作：</strong>
+1. 打开12306 APP → 查询8月2日长沙→郑州
+2. 查看T370是否还有余票
+3. 如果有票 → 立即购买
+4. 如果无票 → 立即提交<strong>候补订单</strong>
+   - T370是热门车次，候补成功率较高
+   - 也可候补其他长沙→郑州的夜间车次</p>
+<p><strong>备选方案：</strong>
+- 如T370候补失败，可考虑：
+  - 长沙→郑州其他车次（Z/K系列）
+  - 长沙→洛阳直达（如有）
+  - 长沙→郑州高铁（白天，约4-5小时）</p>
+<hr />
+<h2 id="_6">📅 未来抢票日历（按日期排序）</h2>
+<h3 id="719_1">7月19日（今天·周日）</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立即</td>
+<td>🔴 <strong>查余票/候补</strong></td>
+<td>7月31日广州→长沙卧铺</td>
+</tr>
+<tr>
+<td>立即</td>
+<td>🔴 <strong>查余票/候补</strong></td>
+<td>8月2日T370长沙→郑州卧铺</td>
+</tr>
+<tr>
+<td>立即</td>
+<td>🔴 <strong>购买高铁票</strong></td>
+<td>8月3日 郑州东→洛阳龙门（今天开售）</td>
+</tr>
+<tr>
+<td>立即</td>
+<td>🔴 <strong>购买机票</strong></td>
+<td>长春⇄深圳/大连往返</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="722">7月22日（周三）🔴 重要抢票日</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开售第一时间</td>
+<td>🔴 <strong>抢卧铺</strong></td>
+<td>8月6日 洛阳→南京（K558/D94）</td>
+</tr>
+<tr>
+<td>说明</td>
+<td>K558是普通卧铺（22:36发→08:48到），D94是动卧（19:41发→03:21到）</td>
+<td>暑期卧铺紧张，必须准时抢</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="723">7月23日（周四）</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开售后</td>
+<td>🟡 <strong>购买高铁票</strong></td>
+<td>8月7日 南京→苏州（班次密集，不太紧张）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="724">7月24日（周五）🟠 重要抢票日</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开售第一时间</td>
+<td>🟠 <strong>抢动卧</strong></td>
+<td>8月8日 苏州→青岛西 D182（22:32发→08:17+1）</td>
+</tr>
+<tr>
+<td>说明</td>
+<td>D182是动车卧铺，暑期热门，需准时抢</td>
+<td>到青岛西后转高铁去烟台</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="725">7月25日（周六）</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开售后</td>
+<td>🟢 <strong>购买城际票</strong></td>
+<td>8月9日 青岛→烟台高铁 + 烟台→威海城际</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="727">7月27日（周一）</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开售后</td>
+<td>🟢 <strong>购买高铁票</strong></td>
+<td>8月11日 大连→长春</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="731-83">7月31日-8月3日</h3>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>详情</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>提前7-10天</td>
+<td>🟡 <strong>购买渡轮票</strong></td>
+<td>8月10日 威海→大连 生生2号（21:30发）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_7">📋 每日执行清单</h2>
+<h3 id="719_2">🔴 今天必须完成（7月19日）</h3>
+<ul>
+<li>[ ] 12306查7月31日广州→长沙余票，无票则候补</li>
+<li>[ ] 12306查8月2日T370长沙→郑州余票，无票则候补</li>
+<li>[ ] 12306购买8月3日郑州东→洛阳龙门高铁票</li>
+<li>[ ] 购买往返机票（长春⇄深圳/大连）</li>
+</ul>
+<hr />
+<h3 id="722_1">🟠 7月22日（周三）抢票</h3>
+<ul>
+<li>[ ] 设闹钟，开售第一时间抢8月6日洛阳→南京卧铺（K558/D94）</li>
+<li>[ ] 如抢不到，立即提交候补</li>
+</ul>
+<hr />
+<h3 id="724_1">🟡 7月24日（周五）抢票</h3>
+<ul>
+<li>[ ] 设闹钟，开售第一时间抢8月8日苏州→青岛西D182动卧</li>
+<li>[ ] 如抢不到，立即提交候补</li>
+</ul>
+<hr />
+<h3 id="725-27">🟢 7月25日-27日购票</h3>
+<ul>
+<li>[ ] 7月25日：购买8月9日青岛→烟台+烟台→威海车票</li>
+<li>[ ] 7月27日：购买8月11日大连→长春高铁票</li>
+</ul>
+<hr />
+<h3 id="731-83_1">🟡 7月31日-8月3日购票</h3>
+<ul>
+<li>[ ] 购买8月10日威海→大连渡轮票（"威海港国际客运"公众号）</li>
+</ul>
+<hr />
+<h2 id="_8">🎯 抢票技巧</h2>
+<ol>
+<li><strong>提前登录12306</strong>：开售前5分钟登录，添加好乘车人信息</li>
+<li><strong>多设备同时抢</strong>：手机+电脑+平板同时操作</li>
+<li><strong>候补购票</strong>：抢不到立即提交候补订单，成功率约60-70%</li>
+<li><strong>关注加开列车</strong>：暑期铁路部门会临时加开列车，开售前3天关注12306公告</li>
+<li><strong>灵活选择日期</strong>：如某日票紧张，可考虑前后浮动1天</li>
+</ol>
+<hr />
+<h2 id="_9">📌 必关注微信公众号</h2>
+<table>
+<thead>
+<tr>
+<th>公众号</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>铁路12306</strong></td>
+<td>购买所有火车票</td>
+</tr>
+<tr>
+<td><strong>威海港国际客运</strong></td>
+<td>购买渡轮船票</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_10">🚨 特别警告</h2>
+<table>
+<thead>
+<tr>
+<th>风险</th>
+<th>说明</th>
+<th>应对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>已过开售</strong></td>
+<td>7月31日广州→长沙、8月2日T370已过开售日</td>
+<td>立即查余票+候补</td>
+</tr>
+<tr>
+<td><strong>卧铺票紧张</strong></td>
+<td>8月6日洛阳→南京、8月8日苏州→青岛西</td>
+<td>7月22日、24日准时抢</td>
+</tr>
+<tr>
+<td><strong>机票涨价</strong></td>
+<td>暑期机票持续上涨</td>
+<td>今天立即购买</td>
+</tr>
+<tr>
+<td><strong>渡轮售罄</strong></td>
+<td>生生2号暑期热门</td>
+<td>提前7天购买</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>本计划基于19天旅行规划v2.4版本制定 | 最后更新：2026年7月19日 17:07</em></p></div>
+</div>
+
+<div class="section" id="transport">
+<h2 class="section-title">🚇 各城市最具性价比交通方式</h2>
+<div class="city-card" id="transport-深圳">
+<h3>🏙️ 深圳</h3>
+<p class="highlight">推荐：地铁为主（日均15元），公交补充</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚇 地铁</strong></td><td>覆盖所有主要景点，1号线/2号线/11号线为核心线路</td></tr>
+<tr><td><strong>🚌 公交</strong></td><td>补充地铁未覆盖区域，票价2元</td></tr>
+<tr><td><strong>🚕 打车</strong></td><td>短途应急使用，起步价10元</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约15元/人/天</p>
+<p>💳 <strong>支付方式：</strong>深圳通卡 / 微信乘车码 / 支付宝乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>地铁11号线直达机场，福田口岸约40分钟</p>
+<p>🚉 <strong>火车站交通：</strong>地铁1号线/4号线覆盖主要火车站</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">1号线（罗宝线）</span>
+<span class="tag">2号线（蛇口线）</span>
+<span class="tag">3号线（龙岗线）</span>
+<span class="tag">4号线（龙华线）</span>
+<span class="tag">9号线</span>
+<span class="tag">11号线（机场线）</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-香港">
+<h3>🇭🇰 香港</h3>
+<p class="highlight">推荐：港铁+天星小轮+叮叮车+步行（八达通卡）</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚇 港铁</strong></td><td>覆盖九龙/港岛主要区域，日均约40HKD</td></tr>
+<tr><td><strong>🚢 天星小轮</strong></td><td>尖沙咀↔中环，2元港币，世界级维港体验</td></tr>
+<tr><td><strong>🚋 叮叮车</strong></td><td>港岛北岸，全程3元港币，复古体验</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>旺角/尖沙咀/中环区域步行最佳</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约50-80HKD/人/天</p>
+<p>💳 <strong>支付方式：</strong>八达通卡（地铁/巴士/便利店通用），购卡150HKD含50押金</p>
+<p>✈️ <strong>机场到市区：</strong>机场快线到中环24分钟（HK$115）；或A字巴士</p>
+<p>🚉 <strong>火车站交通：</strong>港铁东铁线直达福田口岸</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">东铁线（去深圳）</span>
+<span class="tag">荃湾线</span>
+<span class="tag">观塘线</span>
+<span class="tag">港岛线</span>
+<span class="tag">屯马线</span>
+<span class="tag">南港岛线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-澳门">
+<h3>🇲🇴 澳门</h3>
+<p class="highlight">推荐：免费发财车（赌场接驳巴士）+ 步行</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚌 发财车</strong></td><td>各大赌场/度假村免费接驳巴士，覆盖主要景点区域</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>澳门半岛城区紧凑，步行最高效</td></tr>
+<tr><td><strong>🚌 普通公交</strong></td><td>6MOP/次，覆盖氹仔等区域</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约0-20MOP/人/天（发财车免费为主）</p>
+<p>💳 <strong>支付方式：</strong>澳门币/港币现金，大部分商户支持支付宝/微信</p>
+<p>✈️ <strong>机场到市区：</strong>发财车/公交MT4到各区域</p>
+<p>🚉 <strong>火车站交通：</strong>步行过关到拱北口岸→珠海站转城际列车</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">澳门轻轨氹仔线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-广州">
+<h3>🏛️ 广州</h3>
+<p class="highlight">推荐：地铁为主（覆盖主要景点），公交补充</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚇 地铁</strong></td><td>覆盖所有主要景点，1/2/5/6号线为核心</td></tr>
+<tr><td><strong>🚢 轮渡</strong></td><td>天字码头珠江夜游/黄埔军校轮渡</td></tr>
+<tr><td><strong>🚌 公交</strong></td><td>补充地铁未达区域，票价2元</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约15-20元/人/天</p>
+<p>💳 <strong>支付方式：</strong>广州通卡 / 微信乘车码 / 支付宝乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>地铁3号线北延段直达白云机场</p>
+<p>🚉 <strong>火车站交通：</strong>广州站/广州东站均有地铁直达</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">1号线</span>
+<span class="tag">2号线</span>
+<span class="tag">5号线</span>
+<span class="tag">6号线</span>
+<span class="tag">7号线</span>
+<span class="tag">APM线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-长沙">
+<h3>🌶️ 长沙</h3>
+<p class="highlight">推荐：地铁+步行，橘子洲/岳麓山有景区观光车</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚇 地铁</strong></td><td>2号线串联橘子洲、五一广场等核心景点</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>太平老街/黄兴路/坡子街步行游览</td></tr>
+<tr><td><strong>🚃 观光车</strong></td><td>橘子洲内40元往返小火车，岳麓山观光车</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约15元/人/天</p>
+<p>💳 <strong>支付方式：</strong>长沙通卡 / 微信乘车码 / 支付宝</p>
+<p>✈️ <strong>机场到市区：</strong>地铁6号线或磁浮快线到市区</p>
+<p>🚉 <strong>火车站交通：</strong>地铁2号线直达长沙火车站</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">1号线</span>
+<span class="tag">2号线</span>
+<span class="tag">3号线</span>
+<span class="tag">4号线</span>
+<span class="tag">5号线</span>
+<span class="tag">6号线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-洛阳">
+<h3>🗿 洛阳</h3>
+<p class="highlight">推荐：公交+打车（老城区公交方便，龙门石窟需公交/打车）</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚌 公交</strong></td><td>老城区覆盖较好，票价1元</td></tr>
+<tr><td><strong>🚕 打车</strong></td><td>龙门石窟/白马寺较远，打车方便</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>洛邑古城/丽景门/十字街步行游览</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约20-30元/人/天</p>
+<p>💳 <strong>支付方式：</strong>微信/支付宝乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>洛阳北郊机场打车到市区约20分钟</p>
+<p>🚉 <strong>火车站交通：</strong>洛阳站（老城区）/洛阳龙门站（高铁），公交/打车到市区</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">洛阳地铁1号线</span>
+<span class="tag">洛阳地铁2号线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-南京">
+<h3>🏮 南京</h3>
+<p class="highlight">推荐：地铁为主（覆盖所有主要景点）</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚇 地铁</strong></td><td>1号线/2号线覆盖中山陵、夫子庙、纪念馆等所有主要景点</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>夫子庙/老门东/鸡鸣寺区域步行最佳</td></tr>
+<tr><td><strong>🚌 公交</strong></td><td>少量补充</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约15元/人/天</p>
+<p>💳 <strong>支付方式：</strong>南京通卡 / 微信乘车码 / 支付宝</p>
+<p>✈️ <strong>机场到市区：</strong>地铁S1号线→南京南站→转1号线/3号线</p>
+<p>🚉 <strong>火车站交通：</strong>地铁1号线/3号线覆盖南京站/南京南站</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">1号线</span>
+<span class="tag">2号线</span>
+<span class="tag">3号线</span>
+<span class="tag">4号线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-苏州">
+<h3>🏯 苏州</h3>
+<p class="highlight">推荐：公交+步行+游船（古城区步行+公交为主）</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚶 步行</strong></td><td>拙政园/苏博/平江路步行串联</td></tr>
+<tr><td><strong>🚌 公交</strong></td><td>覆盖虎丘/留园/寒山寺等景点，票价1-2元</td></tr>
+<tr><td><strong>🚣 游船</strong></td><td>山塘街/平江路水巷游船体验</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约15-20元/人/天</p>
+<p>💳 <strong>支付方式：</strong>苏州通卡 / 微信乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>苏州无机场，上海虹桥转高铁25分钟到苏州</p>
+<p>🚉 <strong>火车站交通：</strong>苏州站（古城区）/苏州北站（高铁），公交/打车便捷</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">苏州地铁1号线</span>
+<span class="tag">苏州地铁2号线</span>
+<span class="tag">苏州地铁4号线</span>
+</div></div>
+</div>
+<div class="city-card" id="transport-烟台">
+<h3>⚓ 烟台</h3>
+<p class="highlight">推荐：公交+打车</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚌 公交</strong></td><td>覆盖主要景点，票价1元</td></tr>
+<tr><td><strong>🚕 打车</strong></td><td>景点间距离适中，打车高效</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>朝阳街/烟台山步行游览</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约20-30元/人/天</p>
+<p>💳 <strong>支付方式：</strong>微信/支付宝乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>烟台蓬莱机场大巴/打车到市区约40分钟</p>
+<p>🚉 <strong>火车站交通：</strong>烟台站位于市中心，公交/步行到景点</p>
+</div>
+</div>
+<div class="city-card" id="transport-威海">
+<h3>🏖️ 威海</h3>
+<p class="highlight">推荐：公交+打车</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚌 公交</strong></td><td>覆盖主要海岸线景点</td></tr>
+<tr><td><strong>🚕 打车</strong></td><td>火炬八街/猫头山等建议打车</td></tr>
+<tr><td><strong>🛵 电动车租赁</strong></td><td>沿海骑行最佳体验，50-80元/天</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约20-40元/人/天</p>
+<p>💳 <strong>支付方式：</strong>微信/支付宝乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>威海大水泊机场大巴到市区</p>
+<p>🚉 <strong>火车站交通：</strong>威海站位于市中心，公交/打车到景点</p>
+</div>
+</div>
+<div class="city-card" id="transport-大连">
+<h3>🌊 大连</h3>
+<p class="highlight">推荐：地铁+公交+步行</p>
+<table class="info-table"><thead><tr><th>交通方式</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>🚇 地铁</strong></td><td>1号线/2号线覆盖星海广场、东港等</td></tr>
+<tr><td><strong>🚌 公交/有轨电车</strong></td><td>201路复古有轨电车体验+日常公交</td></tr>
+<tr><td><strong>🚶 步行</strong></td><td>星海广场/滨海路栈道步行</td></tr>
+</tbody></table>
+<div class="transport-info">
+<p>💰 <strong>日均费用：</strong>约15-20元/人/天</p>
+<p>💳 <strong>支付方式：</strong>明珠通卡 / 微信乘车码</p>
+<p>✈️ <strong>机场到市区：</strong>地铁2号线直达周水子机场</p>
+<p>🚉 <strong>火车站交通：</strong>地铁3号线/5号线覆盖大连站/大连北站</p>
+</div>
+<div class="metro-tags">
+<p><strong>🚇 地铁线路：</strong></p>
+<div class="tags">
+<span class="tag">大连地铁1号线</span>
+<span class="tag">大连地铁2号线</span>
+<span class="tag">大连地铁3号线</span>
+<span class="tag">大连地铁5号线</span>
+</div></div>
+</div>
+</div>
+
+
+<div class="section" id="metro-maps">
+<h2 class="section-title">🗺️ 地铁线路示意图</h2>
+<p class="section-desc">以下为各城市地铁线路概览，标注了行程中用到的关键站点。点击站名可跳转高德地图导航。</p>
+<div class="city-card" id="metro-深圳">
+<h3>🏙️ 深圳地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">1号线（罗宝线）</span>
+<span class="metro-line-tag">2号线（蛇口线）</span>
+<span class="metro-line-tag">3号线（龙岗线）</span>
+<span class="metro-line-tag">4号线（龙华线）</span>
+<span class="metro-line-tag">9号线</span>
+<span class="metro-line-tag">11号线（机场线）</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=113.9673,22.5141,深圳湾公园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 深圳湾公园<span class="desc">海滨公园，远眺香港</span></a>
+<a href="https://uri.amap.com/navigation?to=113.9507,22.5147,人才公园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 人才公园<span class="desc">π桥、星光桥打卡</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1203,22.5486,东门老街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 东门老街<span class="desc">深圳最老牌商业街</span></a>
+<a href="https://uri.amap.com/navigation?to=114.0588,22.5578,莲花山公园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 莲花山公园<span class="desc">邓小平铜像，俯瞰CBD</span></a>
+<a href="https://uri.amap.com/navigation?to=114.0885,22.5469,华强北&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 华强北<span class="desc">全球最大电子市场</span></a>
+<a href="https://uri.amap.com/navigation?to=113.9185,22.4783,海上世界&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 海上世界<span class="desc">海滨夜景灯光秀</span></a>
+<a href="https://uri.amap.com/navigation?to=113.9543,22.5093,大疆旗舰店&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 大疆旗舰店<span class="desc">欢乐海岸店，科技体验</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1254,22.543,万象城&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 万象城<span class="desc">高端商业体验</span></a>
+<a href="https://uri.amap.com/navigation?to=114.0678,22.5243,深圳福田口岸&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 深圳福田口岸<span class="desc">过关去香港</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-香港">
+<h3>🇭🇰 香港地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">东铁线（去深圳）</span>
+<span class="metro-line-tag">荃湾线</span>
+<span class="metro-line-tag">观塘线</span>
+<span class="metro-line-tag">港岛线</span>
+<span class="metro-line-tag">屯马线</span>
+<span class="metro-line-tag">南港岛线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=114.1694,22.3193,旺角&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 旺角<span class="desc">朗豪坊、花园街、女人街</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1702,22.3097,油麻地&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 油麻地<span class="desc">警署打卡、庙街</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1712,22.2956,尖沙咀&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 尖沙咀<span class="desc">海港城、K11 MUSEA</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1586,22.2818,中环&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 中环<span class="desc">IFC、半山扶梯</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1479,22.2717,太平山&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 太平山<span class="desc">山顶缆车、凌霄阁观景台</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1752,22.2848,金紫荆广场&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 金紫荆广场<span class="desc">回归纪念、维港海岸线</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1639,22.2855,维多利亚港&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 维多利亚港<span class="desc">世界级海港</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1732,22.2937,星光大道&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 星光大道<span class="desc">幻彩咏香江灯光秀</span></a>
+<a href="https://uri.amap.com/navigation?to=114.1678,22.5243,福田口岸(港方)&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 福田口岸(港方)<span class="desc">返回深圳口岸</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-澳门">
+<h3>🇲🇴 澳门地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">澳门轻轨氹仔线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=113.5419,22.1926,大三巴牌坊&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 大三巴牌坊<span class="desc">世界文化遗产，400年历史</span></a>
+<a href="https://uri.amap.com/navigation?to=113.543,22.1913,玫瑰圣母堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 玫瑰圣母堂<span class="desc">巴洛克式教堂</span></a>
+<a href="https://uri.amap.com/navigation?to=113.5456,22.1968,疯堂斜巷&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 疯堂斜巷<span class="desc">南欧式老街，彩色房子</span></a>
+<a href="https://uri.amap.com/navigation?to=113.5575,22.1607,官也街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 官也街<span class="desc">氹仔小吃街</span></a>
+<a href="https://uri.amap.com/navigation?to=113.5652,22.1485,威尼斯人&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 威尼斯人<span class="desc">室内运河</span></a>
+<a href="https://uri.amap.com/navigation?to=113.5678,22.1469,巴黎人&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 巴黎人<span class="desc">铁塔</span></a>
+<a href="https://uri.amap.com/navigation?to=113.5596,22.1438,永利皇宫&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 永利皇宫<span class="desc">音乐喷泉</span></a>
+<a href="https://uri.amap.com/navigation?to=113.5483,22.216,拱北口岸&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 拱北口岸<span class="desc">步行过关到珠海</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-广州">
+<h3>🏛️ 广州地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">1号线</span>
+<span class="metro-line-tag">2号线</span>
+<span class="metro-line-tag">5号线</span>
+<span class="metro-line-tag">6号线</span>
+<span class="metro-line-tag">7号线</span>
+<span class="metro-line-tag">APM线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=113.4619,23.0455,黄埔军校旧址&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 黄埔军校旧址<span class="desc">中国近代军事教育摇篮</span></a>
+<a href="https://uri.amap.com/navigation?to=113.2463,23.1291,陈家祠&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 陈家祠<span class="desc">岭南建筑艺术明珠</span></a>
+<a href="https://uri.amap.com/navigation?to=113.2387,23.1228,永庆坊&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 永庆坊<span class="desc">西关老街活化，李小龙祖居</span></a>
+<a href="https://uri.amap.com/navigation?to=113.235,23.1245,荔枝湾涌&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 荔枝湾涌<span class="desc">岭南水乡风貌</span></a>
+<a href="https://uri.amap.com/navigation?to=113.2603,23.1174,石室圣心大教堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 石室圣心大教堂<span class="desc">全石结构哥特式教堂</span></a>
+<a href="https://uri.amap.com/navigation?to=113.2637,23.1368,南越王博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 南越王博物馆<span class="desc">两千年南越国文明</span></a>
+<a href="https://uri.amap.com/navigation?to=113.265,23.1353,中山纪念堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 中山纪念堂<span class="desc">纪念孙中山宏伟建筑</span></a>
+<a href="https://uri.amap.com/navigation?to=113.2648,23.1254,北京路&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 北京路<span class="desc">千年古道遗址</span></a>
+<a href="https://uri.amap.com/navigation?to=113.3213,23.119,广东省博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 广东省博物馆<span class="desc">月光宝盒造型</span></a>
+<a href="https://uri.amap.com/navigation?to=113.3215,23.1185,花城广场&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 花城广场<span class="desc">广州城市客厅</span></a>
+<a href="https://uri.amap.com/navigation?to=113.3234,23.1067,广州塔&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 广州塔<span class="desc">600米小蛮腰</span></a>
+<a href="https://uri.amap.com/navigation?to=113.2588,23.1283,六榕寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 六榕寺<span class="desc">千年古寺花塔</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-长沙">
+<h3>🌶️ 长沙地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">1号线</span>
+<span class="metro-line-tag">2号线</span>
+<span class="metro-line-tag">3号线</span>
+<span class="metro-line-tag">4号线</span>
+<span class="metro-line-tag">5号线</span>
+<span class="metro-line-tag">6号线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=112.9551,28.188,橘子洲&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 橘子洲<span class="desc">青年毛泽东雕像</span></a>
+<a href="https://uri.amap.com/navigation?to=112.9386,28.1955,岳麓山&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 岳麓山<span class="desc">南岳衡山72峰之一</span></a>
+<a href="https://uri.amap.com/navigation?to=112.9356,28.1845,岳麓书院&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 岳麓书院<span class="desc">千年学府</span></a>
+<a href="https://uri.amap.com/navigation?to=112.979,28.1928,湖南省博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 湖南省博物馆<span class="desc">马王堆汉墓陈列</span></a>
+<a href="https://uri.amap.com/navigation?to=112.9713,28.1961,太平老街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 太平老街<span class="desc">长沙保存最完好古街</span></a>
+<a href="https://uri.amap.com/navigation?to=112.9797,28.1887,天心阁&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 天心阁<span class="desc">长沙古城标志</span></a>
+<a href="https://uri.amap.com/navigation?to=112.9695,28.194,杜甫江阁&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 杜甫江阁<span class="desc">仿唐建筑，湘江边</span></a>
+<a href="https://uri.amap.com/navigation?to=112.9788,28.1978,黄兴路步行街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 黄兴路步行街<span class="desc">长沙最繁华商业街</span></a>
+<a href="https://uri.amap.com/navigation?to=113.0006,28.1944,长沙站&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 长沙站<span class="desc">火车站</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-洛阳">
+<h3>🗿 洛阳地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">洛阳地铁1号线</span>
+<span class="metro-line-tag">洛阳地铁2号线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=112.4695,34.4657,龙门石窟&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 龙门石窟<span class="desc">世界文化遗产，卢舍那大佛</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4667,34.565,关林庙&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 关林庙<span class="desc">关羽首级安葬地</span></a>
+<a href="https://uri.amap.com/navigation?to=112.6318,34.732,白马寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 白马寺<span class="desc">中国第一古刹</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4386,34.6196,洛阳博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 洛阳博物馆<span class="desc">夏商周青铜器、唐三彩</span></a>
+<a href="https://uri.amap.com/navigation?to=112.487,34.6733,隋唐大运河博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 隋唐大运河博物馆<span class="desc">大运河与世界遗产</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4691,34.6719,洛邑古城&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 洛邑古城<span class="desc">免费古风街区</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4527,34.6724,明堂天堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 明堂天堂<span class="desc">武则天万象神宫</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4517,34.6688,应天门&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 应天门<span class="desc">隋唐洛阳城正南门</span></a>
+<a href="https://uri.amap.com/navigation?to=112.46,34.674,丽景门&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 丽景门<span class="desc">洛阳老城标志性城门</span></a>
+<a href="https://uri.amap.com/navigation?to=112.459,34.673,十字街夜市&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 十字街夜市<span class="desc">洛阳水席、不翻汤</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4416,34.6836,洛阳站&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 洛阳站<span class="desc">火车站</span></a>
+<a href="https://uri.amap.com/navigation?to=112.4441,34.5539,洛阳龙门站&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 洛阳龙门站<span class="desc">高铁站</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-南京">
+<h3>🏮 南京地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">1号线</span>
+<span class="metro-line-tag">2号线</span>
+<span class="metro-line-tag">3号线</span>
+<span class="metro-line-tag">4号线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=118.7467,32.0369,南京大屠杀遇难同胞纪念馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 南京大屠杀遇难同胞纪念馆<span class="desc">每个中国年轻人都应该来的地方</span></a>
+<a href="https://uri.amap.com/navigation?to=118.8489,32.0629,中山陵&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 中山陵<span class="desc">孙中山先生陵寝</span></a>
+<a href="https://uri.amap.com/navigation?to=118.8476,32.06,音乐台&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 音乐台<span class="desc">中山陵旁，半圆形音乐台</span></a>
+<a href="https://uri.amap.com/navigation?to=118.8412,32.0533,美龄宫&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 美龄宫<span class="desc">蒋介石宋美龄官邸</span></a>
+<a href="https://uri.amap.com/navigation?to=118.8168,32.044,南京博物院&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 南京博物院<span class="desc">中国三大博物馆之一</span></a>
+<a href="https://uri.amap.com/navigation?to=118.7897,32.0556,鸡鸣寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 鸡鸣寺<span class="desc">南京最古老寺庙</span></a>
+<a href="https://uri.amap.com/navigation?to=118.791,32.053,南京城墙(台城)&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 南京城墙(台城)<span class="desc">600年明代城墙</span></a>
+<a href="https://uri.amap.com/navigation?to=118.7867,32.0165,夫子庙&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 夫子庙<span class="desc">秦淮河畔千年文脉</span></a>
+<a href="https://uri.amap.com/navigation?to=118.7884,32.02,老门东&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 老门东<span class="desc">历史街区</span></a>
+<a href="https://uri.amap.com/navigation?to=118.8017,32.0855,南京站&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 南京站<span class="desc">火车站</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-苏州">
+<h3>🏯 苏州地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">苏州地铁1号线</span>
+<span class="metro-line-tag">苏州地铁2号线</span>
+<span class="metro-line-tag">苏州地铁4号线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=120.6319,31.3254,拙政园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 拙政园<span class="desc">中国四大名园之首</span></a>
+<a href="https://uri.amap.com/navigation?to=120.6293,31.325,苏州博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 苏州博物馆<span class="desc">贝聿铭封山之作</span></a>
+<a href="https://uri.amap.com/navigation?to=120.637,31.322,平江路&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 平江路<span class="desc">2500年历史水乡古街</span></a>
+<a href="https://uri.amap.com/navigation?to=120.593,31.3235,留园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 留园<span class="desc">中国四大名园之二</span></a>
+<a href="https://uri.amap.com/navigation?to=120.5753,31.332,虎丘&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 虎丘<span class="desc">吴中第一名胜</span></a>
+<a href="https://uri.amap.com/navigation?to=120.5689,31.3196,寒山寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 寒山寺<span class="desc">姑苏城外寒山寺</span></a>
+<a href="https://uri.amap.com/navigation?to=120.594,31.3265,山塘街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 山塘街<span class="desc">七里山塘到虎丘</span></a>
+<a href="https://uri.amap.com/navigation?to=120.708,31.314,金鸡湖&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 金鸡湖<span class="desc">苏州工业园区现代面</span></a>
+<a href="https://uri.amap.com/navigation?to=120.706,31.308,东方之门&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 东方之门<span class="desc">大秋裤打卡</span></a>
+<a href="https://uri.amap.com/navigation?to=120.616,31.328,苏州站&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 苏州站<span class="desc">火车站</span></a>
+</div>
+</div>
+<div class="city-card" id="metro-大连">
+<h3>🌊 大连地铁</h3>
+<div class="metro-lines">
+<span class="metro-line-tag">大连地铁1号线</span>
+<span class="metro-line-tag">大连地铁2号线</span>
+<span class="metro-line-tag">大连地铁3号线</span>
+<span class="metro-line-tag">大连地铁5号线</span>
+</div>
+<h4>📍 行程关键站点</h4>
+<div class="station-list">
+<a href="https://uri.amap.com/navigation?to=121.585,38.871,星海广场&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 星海广场<span class="desc">亚洲最大城市广场</span></a>
+<a href="https://uri.amap.com/navigation?to=121.57,38.865,星海湾跨海大桥&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 星海湾跨海大桥<span class="desc">壮观海上大桥</span></a>
+<a href="https://uri.amap.com/navigation?to=121.605,38.858,银沙滩&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 银沙滩<span class="desc">碧海银沙</span></a>
+<a href="https://uri.amap.com/navigation?to=121.644,38.858,大连渔人码头&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 大连渔人码头<span class="desc">欧式建筑+渔船港湾</span></a>
+<a href="https://uri.amap.com/navigation?to=121.655,38.905,威尼斯水城&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🏛️ 威尼斯水城<span class="desc">东方威尼斯</span></a>
+<a href="https://uri.amap.com/navigation?to=121.635,38.914,大连站&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 大连站<span class="desc">火车站</span></a>
+<a href="https://uri.amap.com/navigation?to=121.657,38.922,大连港&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="station-item">🚉 大连港<span class="desc">渡轮到达港</span></a>
+</div>
+</div>
+</div>
+
+
+<div class="section" id="attraction-maps">
+<h2 class="section-title">📍 景点分布图（点击导航）</h2>
+<p class="section-desc">点击下方任意景点名称，可直接跳转高德地图APP/网页版进行导航。标注了景点、火车站、机场位置。</p>
+<div class="city-map-card" id="map-深圳">
+<h3>深圳景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=深圳景点&city=深圳" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=113.9673,22.5141,深圳湾公园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到深圳湾公园">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">深圳湾公园</span>
+                <span class="attr-desc">海滨公园，远眺香港</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.9507,22.5147,人才公园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到人才公园">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">人才公园</span>
+                <span class="attr-desc">π桥、星光桥打卡</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1203,22.5486,东门老街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到东门老街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">东门老街</span>
+                <span class="attr-desc">深圳最老牌商业街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.0588,22.5578,莲花山公园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到莲花山公园">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">莲花山公园</span>
+                <span class="attr-desc">邓小平铜像，俯瞰CBD</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.0885,22.5469,华强北&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到华强北">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">华强北</span>
+                <span class="attr-desc">全球最大电子市场</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.9185,22.4783,海上世界&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到海上世界">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">海上世界</span>
+                <span class="attr-desc">海滨夜景灯光秀</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.9543,22.5093,大疆旗舰店&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到大疆旗舰店">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">大疆旗舰店</span>
+                <span class="attr-desc">欢乐海岸店，科技体验</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1254,22.543,万象城&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到万象城">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">万象城</span>
+                <span class="attr-desc">高端商业体验</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.0678,22.5243,深圳福田口岸&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到深圳福田口岸">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">深圳福田口岸</span>
+                <span class="attr-desc">过关去香港</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.8108,22.6389,深圳宝安机场&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到深圳宝安机场">
+                <span class="attr-icon">✈️</span>
+                <span class="attr-name">深圳宝安机场</span>
+                <span class="attr-desc">起点机场</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-香港">
+<h3>香港景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=香港景点&city=香港" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=114.1694,22.3193,旺角&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到旺角">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">旺角</span>
+                <span class="attr-desc">朗豪坊、花园街、女人街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1702,22.3097,油麻地&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到油麻地">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">油麻地</span>
+                <span class="attr-desc">警署打卡、庙街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1712,22.2956,尖沙咀&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到尖沙咀">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">尖沙咀</span>
+                <span class="attr-desc">海港城、K11 MUSEA</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1586,22.2818,中环&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到中环">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">中环</span>
+                <span class="attr-desc">IFC、半山扶梯</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1479,22.2717,太平山&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到太平山">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">太平山</span>
+                <span class="attr-desc">山顶缆车、凌霄阁观景台</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1752,22.2848,金紫荆广场&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到金紫荆广场">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">金紫荆广场</span>
+                <span class="attr-desc">回归纪念、维港海岸线</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1639,22.2855,维多利亚港&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到维多利亚港">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">维多利亚港</span>
+                <span class="attr-desc">世界级海港</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1732,22.2937,星光大道&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到星光大道">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">星光大道</span>
+                <span class="attr-desc">幻彩咏香江灯光秀</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=114.1678,22.5243,福田口岸(港方)&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到福田口岸(港方)">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">福田口岸(港方)</span>
+                <span class="attr-desc">返回深圳口岸</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-澳门">
+<h3>澳门景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=澳门景点&city=澳门" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=113.5419,22.1926,大三巴牌坊&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到大三巴牌坊">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">大三巴牌坊</span>
+                <span class="attr-desc">世界文化遗产，400年历史</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.543,22.1913,玫瑰圣母堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到玫瑰圣母堂">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">玫瑰圣母堂</span>
+                <span class="attr-desc">巴洛克式教堂</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.5456,22.1968,疯堂斜巷&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到疯堂斜巷">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">疯堂斜巷</span>
+                <span class="attr-desc">南欧式老街，彩色房子</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.5575,22.1607,官也街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到官也街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">官也街</span>
+                <span class="attr-desc">氹仔小吃街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.5652,22.1485,威尼斯人&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到威尼斯人">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">威尼斯人</span>
+                <span class="attr-desc">室内运河</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.5678,22.1469,巴黎人&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到巴黎人">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">巴黎人</span>
+                <span class="attr-desc">铁塔</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.5596,22.1438,永利皇宫&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到永利皇宫">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">永利皇宫</span>
+                <span class="attr-desc">音乐喷泉</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.5483,22.216,拱北口岸&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到拱北口岸">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">拱北口岸</span>
+                <span class="attr-desc">步行过关到珠海</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-广州">
+<h3>广州景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=广州景点&city=广州" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=113.4619,23.0455,黄埔军校旧址&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到黄埔军校旧址">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">黄埔军校旧址</span>
+                <span class="attr-desc">中国近代军事教育摇篮</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.2463,23.1291,陈家祠&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到陈家祠">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">陈家祠</span>
+                <span class="attr-desc">岭南建筑艺术明珠</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.2387,23.1228,永庆坊&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到永庆坊">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">永庆坊</span>
+                <span class="attr-desc">西关老街活化，李小龙祖居</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.235,23.1245,荔枝湾涌&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到荔枝湾涌">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">荔枝湾涌</span>
+                <span class="attr-desc">岭南水乡风貌</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.2603,23.1174,石室圣心大教堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到石室圣心大教堂">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">石室圣心大教堂</span>
+                <span class="attr-desc">全石结构哥特式教堂</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.2637,23.1368,南越王博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到南越王博物馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">南越王博物馆</span>
+                <span class="attr-desc">两千年南越国文明</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.265,23.1353,中山纪念堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到中山纪念堂">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">中山纪念堂</span>
+                <span class="attr-desc">纪念孙中山宏伟建筑</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.2648,23.1254,北京路&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到北京路">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">北京路</span>
+                <span class="attr-desc">千年古道遗址</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.3213,23.119,广东省博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到广东省博物馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">广东省博物馆</span>
+                <span class="attr-desc">月光宝盒造型</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.3215,23.1185,花城广场&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到花城广场">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">花城广场</span>
+                <span class="attr-desc">广州城市客厅</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.3234,23.1067,广州塔&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到广州塔">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">广州塔</span>
+                <span class="attr-desc">600米小蛮腰</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.2588,23.1283,六榕寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到六榕寺">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">六榕寺</span>
+                <span class="attr-desc">千年古寺花塔</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-长沙">
+<h3>长沙景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=长沙景点&city=长沙" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=112.9551,28.188,橘子洲&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到橘子洲">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">橘子洲</span>
+                <span class="attr-desc">青年毛泽东雕像</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.9386,28.1955,岳麓山&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到岳麓山">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">岳麓山</span>
+                <span class="attr-desc">南岳衡山72峰之一</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.9356,28.1845,岳麓书院&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到岳麓书院">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">岳麓书院</span>
+                <span class="attr-desc">千年学府</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.979,28.1928,湖南省博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到湖南省博物馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">湖南省博物馆</span>
+                <span class="attr-desc">马王堆汉墓陈列</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.9713,28.1961,太平老街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到太平老街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">太平老街</span>
+                <span class="attr-desc">长沙保存最完好古街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.9797,28.1887,天心阁&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到天心阁">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">天心阁</span>
+                <span class="attr-desc">长沙古城标志</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.9695,28.194,杜甫江阁&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到杜甫江阁">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">杜甫江阁</span>
+                <span class="attr-desc">仿唐建筑，湘江边</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.9788,28.1978,黄兴路步行街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到黄兴路步行街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">黄兴路步行街</span>
+                <span class="attr-desc">长沙最繁华商业街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=113.0006,28.1944,长沙站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到长沙站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">长沙站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-洛阳">
+<h3>洛阳景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=洛阳景点&city=洛阳" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=112.4695,34.4657,龙门石窟&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到龙门石窟">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">龙门石窟</span>
+                <span class="attr-desc">世界文化遗产，卢舍那大佛</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4667,34.565,关林庙&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到关林庙">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">关林庙</span>
+                <span class="attr-desc">关羽首级安葬地</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.6318,34.732,白马寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到白马寺">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">白马寺</span>
+                <span class="attr-desc">中国第一古刹</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4386,34.6196,洛阳博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到洛阳博物馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">洛阳博物馆</span>
+                <span class="attr-desc">夏商周青铜器、唐三彩</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.487,34.6733,隋唐大运河博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到隋唐大运河博物馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">隋唐大运河博物馆</span>
+                <span class="attr-desc">大运河与世界遗产</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4691,34.6719,洛邑古城&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到洛邑古城">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">洛邑古城</span>
+                <span class="attr-desc">免费古风街区</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4527,34.6724,明堂天堂&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到明堂天堂">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">明堂天堂</span>
+                <span class="attr-desc">武则天万象神宫</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4517,34.6688,应天门&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到应天门">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">应天门</span>
+                <span class="attr-desc">隋唐洛阳城正南门</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.46,34.674,丽景门&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到丽景门">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">丽景门</span>
+                <span class="attr-desc">洛阳老城标志性城门</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.459,34.673,十字街夜市&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到十字街夜市">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">十字街夜市</span>
+                <span class="attr-desc">洛阳水席、不翻汤</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4416,34.6836,洛阳站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到洛阳站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">洛阳站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=112.4441,34.5539,洛阳龙门站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到洛阳龙门站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">洛阳龙门站</span>
+                <span class="attr-desc">高铁站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-南京">
+<h3>南京景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=南京景点&city=南京" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=118.7467,32.0369,南京大屠杀遇难同胞纪念馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到南京大屠杀遇难同胞纪念馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">南京大屠杀遇难同胞纪念馆</span>
+                <span class="attr-desc">每个中国年轻人都应该来的地方</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.8489,32.0629,中山陵&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到中山陵">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">中山陵</span>
+                <span class="attr-desc">孙中山先生陵寝</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.8476,32.06,音乐台&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到音乐台">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">音乐台</span>
+                <span class="attr-desc">中山陵旁，半圆形音乐台</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.8412,32.0533,美龄宫&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到美龄宫">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">美龄宫</span>
+                <span class="attr-desc">蒋介石宋美龄官邸</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.8168,32.044,南京博物院&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到南京博物院">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">南京博物院</span>
+                <span class="attr-desc">中国三大博物馆之一</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.7897,32.0556,鸡鸣寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到鸡鸣寺">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">鸡鸣寺</span>
+                <span class="attr-desc">南京最古老寺庙</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.791,32.053,南京城墙(台城)&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到南京城墙(台城)">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">南京城墙(台城)</span>
+                <span class="attr-desc">600年明代城墙</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.7867,32.0165,夫子庙&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到夫子庙">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">夫子庙</span>
+                <span class="attr-desc">秦淮河畔千年文脉</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.7884,32.02,老门东&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到老门东">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">老门东</span>
+                <span class="attr-desc">历史街区</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=118.8017,32.0855,南京站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到南京站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">南京站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-苏州">
+<h3>苏州景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=苏州景点&city=苏州" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=120.6319,31.3254,拙政园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到拙政园">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">拙政园</span>
+                <span class="attr-desc">中国四大名园之首</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.6293,31.325,苏州博物馆&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到苏州博物馆">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">苏州博物馆</span>
+                <span class="attr-desc">贝聿铭封山之作</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.637,31.322,平江路&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到平江路">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">平江路</span>
+                <span class="attr-desc">2500年历史水乡古街</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.593,31.3235,留园&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到留园">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">留园</span>
+                <span class="attr-desc">中国四大名园之二</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.5753,31.332,虎丘&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到虎丘">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">虎丘</span>
+                <span class="attr-desc">吴中第一名胜</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.5689,31.3196,寒山寺&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到寒山寺">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">寒山寺</span>
+                <span class="attr-desc">姑苏城外寒山寺</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.594,31.3265,山塘街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到山塘街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">山塘街</span>
+                <span class="attr-desc">七里山塘到虎丘</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.708,31.314,金鸡湖&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到金鸡湖">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">金鸡湖</span>
+                <span class="attr-desc">苏州工业园区现代面</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.706,31.308,东方之门&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到东方之门">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">东方之门</span>
+                <span class="attr-desc">大秋裤打卡</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=120.616,31.328,苏州站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到苏州站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">苏州站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-烟台">
+<h3>烟台景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=烟台景点&city=烟台" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=121.397,37.539,朝阳街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到朝阳街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">朝阳街</span>
+                <span class="attr-desc">百年老街近现代建筑群</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.4006,37.543,烟台山&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到烟台山">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">烟台山</span>
+                <span class="attr-desc">灯塔、领事馆旧址群</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.4083,37.5417,东炮台&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到东炮台">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">东炮台</span>
+                <span class="attr-desc">清末海防炮台</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.4267,37.53,渔人码头&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到渔人码头">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">渔人码头</span>
+                <span class="attr-desc">海鲜大餐、渔船港湾</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.3936,37.542,烟台站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到烟台站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">烟台站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-威海">
+<h3>威海景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=威海景点&city=威海" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=122.086,37.546,火炬八街&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到火炬八街">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">火炬八街</span>
+                <span class="attr-desc">网红下坡路直通大海</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=122.12,37.531,猫头山&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到猫头山">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">猫头山</span>
+                <span class="attr-desc">海蚀地貌，奇石怪松</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=122.131,37.491,威海港&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到威海港">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">威海港</span>
+                <span class="attr-desc">渡轮出发港</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=122.123,37.51,威海站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到威海站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">威海站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+<div class="city-map-card" id="map-大连">
+<h3>大连景点分布</h3>
+<div class="map-container">
+<iframe src="https://www.amap.com/search?query=大连景点&city=大连" width="100%" height="300" frameborder="0" style="border-radius:8px;" loading="lazy"></iframe>
+</div>
+<div class="attraction-grid">
+<a href="https://uri.amap.com/navigation?to=121.585,38.871,星海广场&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到星海广场">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">星海广场</span>
+                <span class="attr-desc">亚洲最大城市广场</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.57,38.865,星海湾跨海大桥&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到星海湾跨海大桥">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">星海湾跨海大桥</span>
+                <span class="attr-desc">壮观海上大桥</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.605,38.858,银沙滩&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到银沙滩">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">银沙滩</span>
+                <span class="attr-desc">碧海银沙</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.644,38.858,大连渔人码头&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到大连渔人码头">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">大连渔人码头</span>
+                <span class="attr-desc">欧式建筑+渔船港湾</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.655,38.905,威尼斯水城&mode=walk&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到威尼斯水城">
+                <span class="attr-icon">📍</span>
+                <span class="attr-name">威尼斯水城</span>
+                <span class="attr-desc">东方威尼斯</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.635,38.914,大连站&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到大连站">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">大连站</span>
+                <span class="attr-desc">火车站</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+<a href="https://uri.amap.com/navigation?to=121.657,38.922,大连港&mode=bus&coordinate=gaode&src=mypage&callnative=0" target="_blank" class="attraction-card" title="点击导航到大连港">
+                <span class="attr-icon">🚉</span>
+                <span class="attr-name">大连港</span>
+                <span class="attr-desc">渡轮到达港</span>
+                <span class="attr-nav">🧭 导航</span>
+            </a>
+</div>
+</div>
+</div>
+
+
+<div class="section" id="bus-transit">
+<h2 class="section-title">🚌 各城市公交交通指南</h2>
+<div class="city-card" id="bus-深圳">
+<h3>🚌 深圳</h3>
+<p class="overview">深圳公交网络发达，与地铁互为补充。主要旅游线路均有公交覆盖。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 深圳湾公园：M106路、M206路到【深圳湾公园】站</div>
+<div class="tip-item">📌 莲花山公园：M202路、M390路到【莲花山公园】站</div>
+<div class="tip-item">📌 东门老街：地铁1号线老街站，公交1路、17路等</div>
+<div class="tip-item">📌 海上世界：地铁2号线海上世界站</div>
+</div>
+</div>
+<div class="city-card" id="bus-香港">
+<h3>🚌 香港</h3>
+<p class="overview">香港巴士覆盖全港，配合港铁和步行，可到达所有景点。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 天星小轮：尖沙咀↔中环，2元港币，每日多班</div>
+<div class="tip-item">📌 叮叮车：坚尼地城↔筲箕湾，全程3元港币</div>
+<div class="tip-item">📌 太平山：山顶缆车，花园道出发，单程约8分钟</div>
+<div class="tip-item">📌 旺角/油麻地：港铁直达，步行游览最高效</div>
+</div>
+</div>
+<div class="city-card" id="bus-澳门">
+<h3>🚌 澳门</h3>
+<p class="overview">澳门主要依靠赌场免费发财车+步行，公交系统为辅。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 大三巴→官也街：乘发财车到新濠天地/银河，步行至氹仔</div>
+<div class="tip-item">📌 澳门半岛各景点步行串联：大三巴→玫瑰堂→疯堂斜巷</div>
+<div class="tip-item">📌 氹仔度假村间有免费穿梭巴士</div>
+<div class="tip-item">📌 公交MT4路连接口岸和氹仔区域</div>
+</div>
+</div>
+<div class="city-card" id="bus-广州">
+<h3>🚌 广州</h3>
+<p class="overview">广州公交网络完善，地铁覆盖主要景点。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 黄埔军校：地铁5号线鱼珠站→鱼珠码头轮渡→长洲岛</div>
+<div class="tip-item">📌 陈家祠：地铁1号线陈家祠站D出口</div>
+<div class="tip-item">📌 永庆坊/荔枝湾涌：地铁1号线/6号线黄沙站</div>
+<div class="tip-item">📌 广东省博物馆：地铁3号线/5号线珠江新城站</div>
+<div class="tip-item">📌 广州塔：地铁3号线广州塔站</div>
+</div>
+</div>
+<div class="city-card" id="bus-长沙">
+<h3>🚌 长沙</h3>
+<p class="overview">长沙地铁2号线串联核心景点，步行覆盖太平老街区域。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 橘子洲：地铁2号线橘子洲站直达，站内乘观光车</div>
+<div class="tip-item">📌 岳麓山：地铁2号线/4号线溁湾镇站，或4号线湖南大学站</div>
+<div class="tip-item">📌 湖南省博物馆：地铁6号线湘雅医院站</div>
+<div class="tip-item">📌 太平老街/黄兴路：地铁2号线湘江中路站/五一广场站</div>
+</div>
+</div>
+<div class="city-card" id="bus-洛阳">
+<h3>🚌 洛阳</h3>
+<p class="overview">洛阳老城区公交方便，远郊景点需打车。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 龙门石窟：公交53路/60路/81路到龙门石窟站，或打车约30元</div>
+<div class="tip-item">📌 白马寺：公交56路直达，或打车约20元</div>
+<div class="tip-item">📌 关林庙：公交53路/60路/81路到关林庙站</div>
+<div class="tip-item">📌 洛邑古城/丽景门：步行可达，老城区核心区域</div>
+<div class="tip-item">📌 洛阳博物馆：公交37路/49路到洛阳博物馆站</div>
+</div>
+</div>
+<div class="city-card" id="bus-南京">
+<h3>🚌 南京</h3>
+<p class="overview">南京地铁覆盖所有主要景点，1/2/3号线为核心。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 纪念馆：地铁2号线云锦路站</div>
+<div class="tip-item">📌 中山陵/音乐台/美龄宫：地铁2号线苜蓿园站，转景区观光车</div>
+<div class="tip-item">📌 南京博物院：地铁2号线明故宫站</div>
+<div class="tip-item">📌 鸡鸣寺/城墙：地铁3号线/4号线鸡鸣寺站</div>
+<div class="tip-item">📌 夫子庙/老门东：地铁3号线夫子庙站</div>
+</div>
+</div>
+<div class="city-card" id="bus-苏州">
+<h3>🚌 苏州</h3>
+<p class="overview">苏州古城区景点集中，公交+步行+游船是最佳组合。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 拙政园/苏博/平江路：步行串联，公交301路/529路到苏州博物馆站</div>
+<div class="tip-item">📌 留园：公交304路/522路到留园站</div>
+<div class="tip-item">📌 虎丘：公交游1路/146路到虎丘站</div>
+<div class="tip-item">📌 寒山寺：公交30路/33路/406路到寒山寺站</div>
+<div class="tip-item">📌 山塘街：地铁2号线山塘街站</div>
+</div>
+</div>
+<div class="city-card" id="bus-烟台">
+<h3>🚌 烟台</h3>
+<p class="overview">烟台市区不大，公交+打车组合最佳。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 朝阳街/烟台山：步行串联，公交3路/17路/28路</div>
+<div class="tip-item">📌 东炮台：公交17路/32路/49路</div>
+<div class="tip-item">📌 渔人码头：公交10路/17路/59路</div>
+</div>
+</div>
+<div class="city-card" id="bus-威海">
+<h3>🚌 威海</h3>
+<p class="overview">威海海岸线景点分散，打车/电动车最佳。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 火炬八街：公交7路/12路到国际海水浴场站</div>
+<div class="tip-item">📌 猫头山：打车/电动车前往，无直达公交</div>
+<div class="tip-item">📌 威海港：打车或公交到港口</div>
+</div>
+</div>
+<div class="city-card" id="bus-大连">
+<h3>🚌 大连</h3>
+<p class="overview">大连地铁+公交+有轨电车覆盖主要景点。</p>
+<div class="bus-tips">
+<div class="tip-item">📌 星海广场：地铁1号线星海广场站</div>
+<div class="tip-item">📌 银沙滩：公交5路/22路/23路，或打车</div>
+<div class="tip-item">📌 渔人码头：公交2路/712路到渔人码头站</div>
+<div class="tip-item">📌 威尼斯水城：地铁2号线东港站</div>
+<div class="tip-item">📌 201路有轨电车：体验百年复古电车，串联老城区</div>
+</div>
+</div>
+</div>
+
+
+<div class="section" style="text-align:center;padding:30px;">
+    <h2 style="color:var(--primary);margin-bottom:12px;">🚀 出发吧！</h2>
+    <p>两个少年，十九天十二城，一路向南再向北。</p>
+    <p>这是属于你们的毕业旅行。</p>
+    <p style="margin-top:16px;color:var(--text-light);font-size:13px;">
+        <a href="#top" style="color:var(--primary);">↑ 回到顶部</a> | 
+        文档生成于 2026年7月
+    </p>
+</div>
+
+</div>
+
+<a href="#top" class="back-top" title="回到顶部">↑</a>
+
+<!-- 回到目录浮动按钮 -->
+<a href="#toc" id="back-to-toc" style="
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 14px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(102,126,234,0.4);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+    opacity: 0.9;
+" onmouseover="this.style.opacity='1';this.style.transform='scale(1.05)'" onmouseout="this.style.opacity='0.9';this.style.transform='scale(1)'">
+    <span style="font-size:18px">📋</span> 回到目录
+</a>
+</body>
+</html>
